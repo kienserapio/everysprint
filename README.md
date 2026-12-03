@@ -75,6 +75,12 @@ flowchart LR
 4. **Stages 6 and 7 repeat per sprint.** A builder agent implements; an independent verifier checks; the builder fixes; the verifier checks again.
 5. **Amend and sync** keep the documents true to what was actually built.
 
+### See it run
+
+<img src="docs/assets/every-next.png" alt="Claude Code output of /every:next on a test project: the current gate, what it still needs, and the next command" width="720">
+
+*Real output of `/every:next` in Claude Code on a test project, rendered as an image.*
+
 ### Two modes
 
 | Mode | The agent loads | Best for |

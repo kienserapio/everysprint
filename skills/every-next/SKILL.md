@@ -7,6 +7,8 @@ description: Tells the user exactly what the current EverySprint gate still need
 
 ## Before you start
 
+Paths that start with `references/` are inside this skill's own folder, next to this `SKILL.md` file. They are not in the project.
+
 1. Read `.everysprint/state.json` in the project root. If it is missing, run the `every-setup` skill first.
 2. Read `docs/DECISIONS.md` if it exists. Never ask the user what it already answers.
 3. Use the chat style in the state file (`focus` or `standard`), as described in `references/guides/COMMUNICATION.md`. The style applies to conversation only; documents are always complete and formal.

@@ -6,6 +6,8 @@ description: One-time EverySprint project setup: chooses lite or full mode, the 
 # EverySprint: Set up a project
 
 
+Paths that start with `references/` are inside this skill's own folder, next to this `SKILL.md` file. They are not in the project.
+
 ## Steps
 
 1. Check for an existing `.everysprint/state.json`. If it exists, show the current settings and ask whether to change them; do not overwrite silently.
@@ -21,6 +23,23 @@ description: One-time EverySprint project setup: chooses lite or full mode, the 
    - `AGENTS.md` and `CLAUDE.md` (merge into existing files instead of replacing them)
    - `docs/README.md`, `docs/DECISIONS.md`, `docs/CHANGELOG.md`
    - `progress.md`
+   If you cannot read the bundled templates (for example, the tool blocks reads outside the project), ask the user to allow reading this skill's folder. If that is not possible, write the files yourself; `.everysprint/state.json` must use exactly this shape:
+
+   ```json
+   {
+     "kit": "everysprint",
+     "version": "1.0.0",
+     "mode": "lite",
+     "projectType": "website",
+     "tracks": { "design": true, "ai": false },
+     "chatStyle": "focus",
+     "currentStage": 1,
+     "gates": { "1": "pending", "2": "pending", "3": "pending", "4": "pending", "5": "pending", "6": "pending", "7": "pending", "8": "pending", "9": "pending" },
+     "currentSprint": null,
+     "lastSyncCommit": null
+   }
+   ```
+
 5. Record the four answers in `docs/DECISIONS.md`.
 6. Say which stage comes first (usually 1, or 2 when research already exists) and the command to run it.
 
