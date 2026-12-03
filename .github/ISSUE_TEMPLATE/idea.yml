@@ -1,0 +1,21 @@
+name: Improvement
+description: Suggest a change to a stage, track, template, or adapter.
+labels: [enhancement]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Stage, track, or file
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: The change and why it helps
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that support the change, if any.

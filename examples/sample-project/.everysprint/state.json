@@ -1,0 +1,25 @@
+{
+  "kit": "everysprint",
+  "version": "1.0.0",
+  "mode": "lite",
+  "projectType": "marketing-site",
+  "tracks": {
+    "design": true,
+    "ai": false
+  },
+  "chatStyle": "focus",
+  "currentStage": 9,
+  "gates": {
+    "1": "passed",
+    "2": "passed",
+    "3": "passed",
+    "4": "passed",
+    "5": "passed",
+    "6": "passed",
+    "7": "passed",
+    "8": "passed",
+    "9": "passed"
+  },
+  "currentSprint": null,
+  "lastSyncCommit": "9d20c7e"
+}

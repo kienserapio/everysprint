@@ -1,0 +1,8 @@
+description = "EverySprint: Show the next gate"
+prompt = """
+Run the EverySprint `every-next` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-next/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

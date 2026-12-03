@@ -1,0 +1,8 @@
+description = "EverySprint: Sync documents with the build"
+prompt = """
+Run the EverySprint `every-sync` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-sync/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

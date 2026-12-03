@@ -1,0 +1,13 @@
+{
+  "name": "every",
+  "version": "1.0.0",
+  "description": "EverySprint: an agent kit of skills, commands, and subagents that takes a project from idea to growth in nine gated stages.",
+  "author": {
+    "name": "Kien Serapio",
+    "url": "https://github.com/kienserapio"
+  },
+  "homepage": "https://github.com/kienserapio/everysprint",
+  "repository": "https://github.com/kienserapio/everysprint",
+  "license": "MIT",
+  "keywords": ["agent-kit", "agent-skills", "workflow", "spec-driven-development", "prd", "architecture", "design-engineering", "ai-engineering", "subagents"]
+}

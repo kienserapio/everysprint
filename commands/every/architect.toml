@@ -1,0 +1,8 @@
+description = "EverySprint stage 3: Architecture and Systems Engineering"
+prompt = """
+Run the EverySprint `every-architect` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-architect/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

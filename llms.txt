@@ -1,0 +1,39 @@
+# EverySprint
+
+> EverySprint is an open-source agent kit of skills, commands, and subagents that takes a project from idea to growth in nine gated stages. It works with Claude Code, Codex CLI, Gemini CLI, OpenCode, and any agent that reads AGENTS.md or Agent Skills.
+
+The nine stages are Discovery, Requirements Definition, Architecture and Systems Engineering, Implementation Planning, Design Engineering, Agentic Development, Independent Verification and Validation, Deployment Engineering and Operations, and Growth Engineering. Two cross-stage tracks cover Design Engineering and AI Engineering. Commands are /every:run, /every:setup, one per stage, /every:amend, /every:sync, /every:status, and /every:next.
+
+## Start here
+
+- [README](https://github.com/kienserapio/everysprint/blob/main/README.md): what the kit is, install, commands
+- [WORKFLOW.md](https://github.com/kienserapio/everysprint/blob/main/WORKFLOW.md): the complete workflow in one file
+
+## Stages
+
+- [Discovery](https://github.com/kienserapio/everysprint/blob/main/stages/01-discovery.md)
+- [Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md)
+- [Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md)
+- [Implementation Planning](https://github.com/kienserapio/everysprint/blob/main/stages/04-implementation-planning.md)
+- [Design Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/05-design-engineering.md)
+- [Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md)
+- [Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md)
+- [Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md)
+- [Growth Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/09-growth-engineering.md)
+
+## Tracks
+
+- [Design Engineering track](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/README.md)
+- [AI Engineering track](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/README.md)
+
+## Guides
+
+- [Adapters per tool](https://github.com/kienserapio/everysprint/blob/main/adapters/README.md)
+- [Tool capabilities](https://github.com/kienserapio/everysprint/blob/main/guides/CAPABILITIES.md)
+- [Models and effort](https://github.com/kienserapio/everysprint/blob/main/guides/MODELS.md)
+- [Recommended skills](https://github.com/kienserapio/everysprint/blob/main/guides/RECOMMENDED-SKILLS.md)
+
+## Optional
+
+- [Templates](https://github.com/kienserapio/everysprint/blob/main/templates/README.md)
+- [Example project](https://github.com/kienserapio/everysprint/blob/main/examples/sample-project/README.md)

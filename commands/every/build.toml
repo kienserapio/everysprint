@@ -1,0 +1,8 @@
+description = "EverySprint stage 6: Agentic Development"
+prompt = """
+Run the EverySprint `every-build` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-build/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

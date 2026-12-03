@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "everysprint",
+  "description": "EverySprint agent kit: nine gated stages from idea to growth.",
+  "owner": {
+    "name": "Kien Serapio",
+    "url": "https://github.com/kienserapio"
+  },
+  "plugins": [
+    {
+      "name": "every",
+      "source": "./",
+      "description": "Skills, commands, and subagents that take a project from idea to growth in nine gated stages.",
+      "version": "1.0.0",
+      "category": "development",
+      "license": "MIT"
+    }
+  ]
+}

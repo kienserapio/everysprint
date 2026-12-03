@@ -1,0 +1,8 @@
+description = "EverySprint stage 5: Design Engineering"
+prompt = """
+Run the EverySprint `every-design` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-design/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

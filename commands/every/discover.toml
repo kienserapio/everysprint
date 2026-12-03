@@ -1,0 +1,8 @@
+description = "EverySprint stage 1: Discovery"
+prompt = """
+Run the EverySprint `every-discover` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-discover/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

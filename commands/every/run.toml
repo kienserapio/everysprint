@@ -1,0 +1,8 @@
+description = "EverySprint: Run the full workflow"
+prompt = """
+Run the EverySprint `every-run` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-run/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

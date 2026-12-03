@@ -1,0 +1,8 @@
+description = "EverySprint: Set up a project"
+prompt = """
+Run the EverySprint `every-setup` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-setup/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""

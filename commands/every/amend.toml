@@ -1,0 +1,8 @@
+description = "EverySprint: Amend before a change"
+prompt = """
+Run the EverySprint `every-amend` skill and follow it exactly.
+
+If skills are not available in this session, read `skills/every-amend/SKILL.md` from the EverySprint extension directory and follow it.
+
+User input: {{args}}
+"""
