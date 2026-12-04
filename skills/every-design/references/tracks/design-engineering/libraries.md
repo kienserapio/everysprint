@@ -147,4 +147,4 @@ And one entry in that file's dependencies list:
 
 - [06-component-and-library-selection.md](06-component-and-library-selection.md): the selection procedure and gate.
 - [05-design-system.md](05-design-system.md): the tokens every library is restyled to.
-- [motion.md](motion.md) and [interaction-feel.md](interaction-feel.md): standards for anything that moves.
+- [motion.md](motion.md) and [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md): standards for anything that moves.

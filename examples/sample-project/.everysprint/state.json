@@ -1,8 +1,8 @@
 {
   "kit": "everysprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mode": "lite",
-  "projectType": "marketing-site",
+  "projectType": "website",
   "tracks": {
     "design": true,
     "ai": false

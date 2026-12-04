@@ -45,7 +45,7 @@ Load if installed. The procedure below is complete without them.
 
 7. **Name one primary action per screen.** It is the action that moves the primary task forward. Other actions are secondary or tertiary. A screen with no action states what it is for (for example, reading).
 
-8. **Decide the navigation model.** State where the user is, where they can go, and how they get back. Location is always visible; see [principles.md](principles.md).
+8. **Decide the navigation model.** State where the user is, where they can go, and how they get back. Location is always visible; see [principles.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/principles.md).
 
 9. **Plan for three widths.** For each screen, note what changes at 360, 768, and 1280 pixels wide: what stacks, what collapses, and what moves into an overlay. Start with the width the main persona uses.
 
@@ -120,4 +120,4 @@ The UX spec lives in the stage 5 folder because stages 5 to 7 read it. It is wri
 | A dead end | A flow step with no outgoing arrow that is not completion | Add a way forward or back |
 | The flow is longer than the alternatives | The step count exceeds the teardown without a reason | Merge steps, add defaults, or defer optional input |
 | Desktop-only thinking | Width notes are empty for 360 | Decide what stacks and what collapses |
-| Styling crept in | The spec names colors or typefaces | Move them to [step 5](05-design-system.md) |
+| Styling crept in | The spec names colors or typefaces | Move them to [step 5](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/05-design-system.md) |

@@ -13,10 +13,10 @@ This file covers tool design, the standard workflow and agent patterns, orchestr
 | Stage | Use |
 |---|---|
 | [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | List tools, rate their risk, choose the pattern, and decide approvals. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build tools, the loop, policy checks, and logging. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Test tool selection, limits, approvals, and misuse cases. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build tools, the loop, policy checks, and logging. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Test tool selection, limits, approvals, and misuse cases. |
 
-Read [01-framing.md](01-framing.md) first. It decides whether an agent is warranted at all.
+Read [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md) first. It decides whether an agent is warranted at all.
 
 ## Decisions to make
 
@@ -191,7 +191,7 @@ Rules:
 3. **Approval shows the real action.** Display the exact parameters that will run: recipient, amount, content, target. Execute exactly what was approved. If anything changes, ask again.
 4. **Approvals expire** and are tied to one action.
 5. **Enforce downstream too.** The system receiving the action should apply its own authorization. OWASP calls this complete mediation.
-6. **Relax on evidence.** Move an action from approval to automatic only as [01-framing.md](01-framing.md) describes.
+6. **Relax on evidence.** Move an action from approval to automatic only as [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md) describes.
 
 ## Action logs
 

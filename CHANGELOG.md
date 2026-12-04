@@ -2,6 +2,22 @@
 
 All notable changes to EverySprint are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-04
+
+### Fixed
+
+- Links inside each skill's bundled references now resolve: links to files that a skill does not bundle point to this repository on GitHub. The link check now covers `skills/`.
+- Motion skills are credited to their MIT-licensed source, emilkowalski/skills.
+- One list of project types across the workflow, setup skill, templates, and example.
+- Setup writes the correct state file even when it cannot read its bundled templates.
+- Every skill states that `references/` is inside the skill's own folder.
+- Stage 1 recommends `competitors` everywhere; duplicate headings in generated skills merged.
+
+### Changed
+
+- The README describes support for agents without skills more precisely, pointing to the generic adapter.
+- The Claude Code adapter documents the one-time permission prompt for reading plugin files.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added

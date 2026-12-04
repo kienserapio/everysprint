@@ -12,10 +12,10 @@ This file covers token budgets, caching, batching, streaming, server-side caps, 
 
 | Stage | Use |
 |---|---|
-| [2 Requirements Definition](../../stages/02-requirements-definition.md) | Record the monthly budget, acceptable cost per user, and required speed. |
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Build the cost model. Set per-call budgets and targets. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build logging, caps, streaming, and caching from the first call. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Verify caps hold and targets are met. |
+| [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | Record the monthly budget, acceptable cost per user, and required speed. |
+| [3 Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | Build the cost model. Set per-call budgets and targets. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build logging, caps, streaming, and caching from the first call. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Verify caps hold and targets are met. |
 | [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Dashboards, alerts, and review routine. Part of the stage gate. |
 
 ## Decisions to make
@@ -65,12 +65,12 @@ Output tokens usually cost more than input tokens and take longer to generate, s
 |---|---|
 | Output cap | Set a maximum output token value on every call, sized to the task |
 | Output shape | Ask for the length you need. Use enums and short fields in schemas |
-| Input ceiling | Enforce the per-part budgets from [04-context-engineering.md](04-context-engineering.md) |
+| Input ceiling | Enforce the per-part budgets from [04-context-engineering.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/04-context-engineering.md) |
 | History | Clear old tool results; compact long sessions |
 | Retrieval | Pass the number of chunks the evals justify, not more |
 | Tools | Send only the tool definitions the call site needs |
 | Reasoning | Enable only where evals show a gain; set its effort or budget |
-| Tier | Smallest model that passes. See [02-models-and-routing.md](02-models-and-routing.md) |
+| Tier | Smallest model that passes. See [02-models-and-routing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/02-models-and-routing.md) |
 | Retries | Cap them. Track the retry rate as a cost multiplier |
 
 Check the response's stop reason. An output cut off at the cap is a failure to handle, not a saving.
@@ -81,7 +81,7 @@ Check the response's stop reason. An output cut off at the cap is a failure to h
 
 Provider prompt caches reuse the processing of an identical prompt prefix, which lowers both input cost and time to first token for repeated content.
 
-1. Order the prompt from stable to variable: tools, system instructions, examples, shared documents, history, then the current request. See [03-prompt-engineering.md](03-prompt-engineering.md).
+1. Order the prompt from stable to variable: tools, system instructions, examples, shared documents, history, then the current request. See [03-prompt-engineering.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/03-prompt-engineering.md).
 2. Find out whether the provider caches automatically or needs explicit markers.
 3. Keep per-request values such as timestamps out of the prefix.
 4. Check the provider's minimum cacheable length. Short prompts may not be cached at all.
@@ -109,7 +109,7 @@ For identical requests with deterministic handling, store the validated result y
 
 ### Embedding caching
 
-Store embeddings by content hash. Re-embed only changed chunks. See [05-retrieval.md](05-retrieval.md).
+Store embeddings by content hash. Re-embed only changed chunks. See [05-retrieval.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/05-retrieval.md).
 
 ## Step 4: Batch
 
@@ -143,8 +143,8 @@ Guidance:
 3. For agents, stream status: which step is running, in plain words.
 4. Handle mid-stream failure: keep what arrived, mark it incomplete, and offer retry.
 5. Let the user cancel, and cancel the upstream request so tokens stop being billed.
-6. Validate structured output only when complete. See [07-structured-outputs.md](07-structured-outputs.md).
-7. Decide how output checks work with streaming. See [09-guardrails.md](09-guardrails.md).
+6. Validate structured output only when complete. See [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md).
+7. Decide how output checks work with streaming. See [09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md).
 
 Other latency levers, in rough order of effect: shorter output, smaller model, prompt caching, fewer sequential calls, parallel calls for independent steps, and less input.
 
@@ -236,7 +236,7 @@ Routine:
 
 1. Name the reviewer. The interview question "who notices when it is wrong" is answered here.
 2. Review a sample of traces weekly, including some flagged and some random.
-3. Turn each real failure into an eval case. See [08-evals.md](08-evals.md).
+3. Turn each real failure into an eval case. See [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 4. Compare production metrics before and after each prompt or model change.
 5. Roll out changes to a share of traffic first, and compare.
 

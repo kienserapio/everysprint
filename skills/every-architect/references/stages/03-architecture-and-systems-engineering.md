@@ -277,7 +277,7 @@ Starting points are in [../templates/03-architecture/](../templates/03-architect
 
 On when the project has an interface. The track adds experience architecture: the screen map, navigation, and main flows, which decide routes and shape the API and data model.
 
-Follow [../tracks/design-engineering/03-experience-architecture.md](../tracks/design-engineering/03-experience-architecture.md). When choosing a front-end framework or component foundation, read [../tracks/design-engineering/libraries.md](../tracks/design-engineering/libraries.md) so the stack ADRs do not rule out the interface the project needs.
+Follow [../tracks/design-engineering/03-experience-architecture.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/03-experience-architecture.md). When choosing a front-end framework or component foundation, read [../tracks/design-engineering/libraries.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/libraries.md) so the stack ADRs do not rule out the interface the project needs.
 
 ## AI Engineering in this stage
 
@@ -288,9 +288,9 @@ On when the product calls a model. The track adds the AI specification, written 
 | Which models, and how requests are routed | [../tracks/ai-engineering/02-models-and-routing.md](../tracks/ai-engineering/02-models-and-routing.md) |
 | Whether retrieval is needed, and over which data | [../tracks/ai-engineering/05-retrieval.md](../tracks/ai-engineering/05-retrieval.md) |
 | Tools the model may call, and agent boundaries | [../tracks/ai-engineering/06-tools-and-agents.md](../tracks/ai-engineering/06-tools-and-agents.md) |
-| Output schemas at the model boundary | [../tracks/ai-engineering/07-structured-outputs.md](../tracks/ai-engineering/07-structured-outputs.md) |
+| Output schemas at the model boundary | [../tracks/ai-engineering/07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) |
 | Safety and abuse controls | [../tracks/ai-engineering/09-guardrails.md](../tracks/ai-engineering/09-guardrails.md) |
-| Budgets for cost and latency, and what is traced | [../tracks/ai-engineering/10-cost-latency-observability.md](../tracks/ai-engineering/10-cost-latency-observability.md) |
+| Budgets for cost and latency, and what is traced | [../tracks/ai-engineering/10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
 
 Model choice is a significant choice and gets an ADR. AI endpoints always trigger rate limiting.
 
@@ -316,4 +316,4 @@ Stage 4 (Implementation Planning) needs:
 - The testing approach from `tdd.md`.
 - The infrastructure table, so setup tasks appear in the first sprint.
 
-Stage 5 uses the screen map and any front-end ADRs. Continue with [04-implementation-planning.md](04-implementation-planning.md).
+Stage 5 uses the screen map and any front-end ADRs. Continue with [04-implementation-planning.md](https://github.com/kienserapio/everysprint/blob/main/stages/04-implementation-planning.md).

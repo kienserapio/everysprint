@@ -27,7 +27,7 @@ Load if installed. The procedure below is complete without them.
 | Skill | Publisher | What it adds |
 |---|---|---|
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Catalogs of palettes, type pairings, and patterns to choose from |
-| apple-design | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Foundations for depth, typography, and motion |
+| apple-design | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Foundations for depth, typography, and motion |
 | emil-design-eng | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Guidance for motion tokens and component polish |
 
 A skill may suggest options. It never overrides the source order below.

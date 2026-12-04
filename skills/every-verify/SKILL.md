@@ -34,7 +34,7 @@ Load these before working if they are installed. Do not wait to be asked. If non
 | `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `systematic-debugging` | [obra/superpowers](https://github.com/obra/superpowers) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
-| `review-animations` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) |
+| `review-animations` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `audit-website` | [squirrelscan/skills](https://github.com/squirrelscan/skills) |
 
 ## Steps

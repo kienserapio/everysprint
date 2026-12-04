@@ -12,9 +12,9 @@ Anthropic describes the aim as finding the smallest set of high-signal tokens th
 
 | Stage | Use |
 |---|---|
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Decide what each call site receives, where it comes from, and the size budget. |
+| [3 Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | Decide what each call site receives, where it comes from, and the size budget. |
 | [6 Agentic Development](../../stages/06-agentic-development.md) | Build context assembly, trimming, compaction, and memory. |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Watch context size and its effect on cost and quality. |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Watch context size and its effect on cost and quality. |
 
 Single-call features need only the budgeting and assembly parts. Multi-turn chat and agents need all of it.
 
@@ -81,7 +81,7 @@ Leave out:
 - Tool definitions the call site never needs. Overlapping tools make selection worse.
 - Old tool results that have already been used.
 - Duplicated content, such as the same document retrieved twice.
-- Secrets, keys, and personal data the task does not require. See [09-guardrails.md](09-guardrails.md).
+- Secrets, keys, and personal data the task does not require. See [09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md).
 
 A useful test from Anthropic's guidance on tools: if a human engineer could not say with confidence which tool applies in a given situation, the model will not do better. The same test applies to any ambiguous piece of context.
 
@@ -95,7 +95,7 @@ A useful test from Anthropic's guidance on tools: if a human engineer could not 
 
 Guidance for choosing:
 
-1. For a single-call feature, preload. Use retrieval if the source is too large to include whole. See [05-retrieval.md](05-retrieval.md).
+1. For a single-call feature, preload. Use retrieval if the source is too large to include whole. See [05-retrieval.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/05-retrieval.md).
 2. For an agent, start hybrid: a short standing brief up front, tools for everything else.
 3. Give just-in-time tools good metadata. File names, folder structure, sizes, and dates help a model decide what to open without opening it.
 4. Support progressive disclosure: list or search first, then read a specific item, then read a specific range.
@@ -117,7 +117,7 @@ Tool results are the most common cause of context overflow in agents. Set limits
 
 Set a hard ceiling per tool result and enforce it in the tool wrapper. When truncating, tell the model that the result was cut and suggest a narrower query. A silent cut looks like complete data.
 
-[06-tools-and-agents.md](06-tools-and-agents.md) covers the rest of tool design.
+[06-tools-and-agents.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/06-tools-and-agents.md) covers the rest of tool design.
 
 ## Step 5: Manage long conversations and runs
 
@@ -161,7 +161,7 @@ Rules:
 2. Have the agent update notes at milestones, not on every turn.
 3. Read notes back at the start of a session and after each compaction.
 4. Treat long-term memory as user data. Scope every read and write to the owning user, give the user a way to view and delete it, and list it in the spec's Privacy section.
-5. Treat stored memory as untrusted when it was derived from third-party content. A poisoned note is a persistent injection. See [09-guardrails.md](09-guardrails.md).
+5. Treat stored memory as untrusted when it was derived from third-party content. A poisoned note is a persistent injection. See [09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md).
 6. Store facts and decisions, not instructions. A memory that says "always do X" should be traceable to something the user said.
 
 ## Step 7: Isolate work in sub-agents

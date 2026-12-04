@@ -29,9 +29,9 @@ Load if installed. The procedure below is complete without them.
 | unslop-ui | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | A | Detects and removes generic generated-interface patterns |
 | better-ui | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | A | Detail fixes: nested radius, optical alignment, surface depth |
 | copywriting | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | A | Replaces filler copy on marketing pages |
-| find-animation-opportunities | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | B | Finds where motion would help |
-| improve-animations | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | B | Improves existing motion |
-| apple-design | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | B | Springs, gestures, and interruptible transitions |
+| find-animation-opportunities | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Finds where motion would help |
+| improve-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Improves existing motion |
+| apple-design | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Springs, gestures, and interruptible transitions |
 | emil-design-eng | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Animation decisions and component polish |
 
 ## Choosing a path

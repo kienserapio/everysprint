@@ -21,7 +21,7 @@ The track is on only when the shipped product calls a model at runtime. Using an
 | Semantic search that uses embeddings | On |
 | Landing page, brochure site, or plain create-read-update-delete system | Off |
 
-If the answer changes mid-project, run `/every:amend`, turn the track on, and start at [01-framing.md](01-framing.md).
+If the answer changes mid-project, run `/every:amend`, turn the track on, and start at [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md).
 
 In lite mode the agent creates `docs/ai/ai-spec.md` and one eval file only. In full mode it loads the track file that matches the current stage, as listed below.
 
@@ -29,11 +29,11 @@ In lite mode the agent creates `docs/ai/ai-spec.md` and one eval file only. In f
 
 | Stage | Added work | Track files |
 |---|---|---|
-| [2 Requirements Definition](../../stages/02-requirements-definition.md) | Decide whether a model is needed. Record what it must do, must never do, and how it fails. Record consent and human hand-off. Run the interview below. | [01-framing.md](01-framing.md), [09-guardrails.md](09-guardrails.md) |
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Choose models and routing, fallback, context and retrieval design, tool design, data handling, and a cost model. Write an ADR for each significant choice. | [02-models-and-routing.md](02-models-and-routing.md), [04-context-engineering.md](04-context-engineering.md), [05-retrieval.md](05-retrieval.md), [06-tools-and-agents.md](06-tools-and-agents.md), [10-cost-latency-observability.md](10-cost-latency-observability.md) |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Write prompts as versioned files. Define output schemas and tools. Add streaming, retries, fallback, and server-side caps. | [03-prompt-engineering.md](03-prompt-engineering.md), [06-tools-and-agents.md](06-tools-and-agents.md), [07-structured-outputs.md](07-structured-outputs.md) |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Run the eval set and regression suite. Run prompt-injection and data-leak tests. Compare results to the pass bar. | [08-evals.md](08-evals.md), [09-guardrails.md](09-guardrails.md) |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Log every call. Enforce cost caps. Monitor latency, cost, and quality. Set alerts. | [10-cost-latency-observability.md](10-cost-latency-observability.md) |
+| [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | Decide whether a model is needed. Record what it must do, must never do, and how it fails. Record consent and human hand-off. Run the interview below. | [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md), [09-guardrails.md](09-guardrails.md) |
+| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Choose models and routing, fallback, context and retrieval design, tool design, data handling, and a cost model. Write an ADR for each significant choice. | [02-models-and-routing.md](02-models-and-routing.md), [04-context-engineering.md](04-context-engineering.md), [05-retrieval.md](05-retrieval.md), [06-tools-and-agents.md](06-tools-and-agents.md), [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Write prompts as versioned files. Define output schemas and tools. Add streaming, retries, fallback, and server-side caps. | [03-prompt-engineering.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/03-prompt-engineering.md), [06-tools-and-agents.md](06-tools-and-agents.md), [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Run the eval set and regression suite. Run prompt-injection and data-leak tests. Compare results to the pass bar. | [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md), [09-guardrails.md](09-guardrails.md) |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Log every call. Enforce cost caps. Monitor latency, cost, and quality. Set alerts. | [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
 
 Stages 1, 4, 5, and 9 get no dedicated track file. Stage 4 still plans the work above as ordinary sprint tasks, each with acceptance checks.
 
@@ -41,16 +41,16 @@ Stages 1, 4, 5, and 9 get no dedicated track file. Stage 4 still plans the work 
 
 | File | Covers |
 |---|---|
-| [01-framing.md](01-framing.md) | Whether a model is needed, the simplest design that works, workflow versus agent, human-in-the-loop |
+| [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md) | Whether a model is needed, the simplest design that works, workflow versus agent, human-in-the-loop |
 | [02-models-and-routing.md](02-models-and-routing.md) | Choosing models by task, tiering, routing, fallback, low-cost and local options |
-| [03-prompt-engineering.md](03-prompt-engineering.md) | Prompt structure, examples, reasoning, versioned prompt files, review, cache-friendly layout |
+| [03-prompt-engineering.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/03-prompt-engineering.md) | Prompt structure, examples, reasoning, versioned prompt files, review, cache-friendly layout |
 | [04-context-engineering.md](04-context-engineering.md) | Context as a budget, retrieval timing, compaction, memory, sub-agent isolation |
 | [05-retrieval.md](05-retrieval.md) | Retrieval-augmented generation from ingestion to evaluation |
 | [06-tools-and-agents.md](06-tools-and-agents.md) | Tool design, agent patterns, MCP, approvals, action logs, loop limits |
-| [07-structured-outputs.md](07-structured-outputs.md) | Schemas, validation, retries, native features versus parsing |
-| [08-evals.md](08-evals.md) | Test sets, graders, regression runs, CI, pass bars |
+| [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) | Schemas, validation, retries, native features versus parsing |
+| [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md) | Test sets, graders, regression runs, CI, pass bars |
 | [09-guardrails.md](09-guardrails.md) | Prompt injection, least privilege, personal data, output filtering, abuse limits, consent |
-| [10-cost-latency-observability.md](10-cost-latency-observability.md) | Token budgets, caching, batching, streaming, caps, logging, tracing, alerting |
+| [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) | Token budgets, caching, batching, streaming, caps, logging, tracing, alerting |
 
 ## Project outputs
 
@@ -71,16 +71,16 @@ Use these eleven sections in this order. A section may be one line, but it may n
 
 | # | Section | What it records | Guidance |
 |---|---|---|---|
-| 1 | Purpose | The job the model does, in one sentence. Why a model is needed. | [01-framing.md](01-framing.md) |
-| 2 | Behavior | Must do, must never do, tone, and what the user sees on failure | [01-framing.md](01-framing.md), [09-guardrails.md](09-guardrails.md) |
+| 1 | Purpose | The job the model does, in one sentence. Why a model is needed. | [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md) |
+| 2 | Behavior | Must do, must never do, tone, and what the user sees on failure | [01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md), [09-guardrails.md](09-guardrails.md) |
 | 3 | Models | Each call site, its model tier, its fallback, and the reason | [02-models-and-routing.md](02-models-and-routing.md) |
 | 4 | Context | What goes into each prompt, retrieval sources, memory, size budget | [04-context-engineering.md](04-context-engineering.md), [05-retrieval.md](05-retrieval.md) |
 | 5 | Tools | Each tool, its inputs, what it may change, its risk rating, what needs approval | [06-tools-and-agents.md](06-tools-and-agents.md) |
-| 6 | Outputs | The schema for every machine-read response | [07-structured-outputs.md](07-structured-outputs.md) |
+| 6 | Outputs | The schema for every machine-read response | [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) |
 | 7 | Guardrails | Input checks, output checks, refusal behavior, injection defenses | [09-guardrails.md](09-guardrails.md) |
-| 8 | Evals | The test set, the graders, the pass bar, when it runs | [08-evals.md](08-evals.md) |
-| 9 | Cost and latency | Budget per call and per user, caps, target time to first token | [10-cost-latency-observability.md](10-cost-latency-observability.md) |
-| 10 | Observability | What is logged, where, how long, and who reviews it | [10-cost-latency-observability.md](10-cost-latency-observability.md) |
+| 8 | Evals | The test set, the graders, the pass bar, when it runs | [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md) |
+| 9 | Cost and latency | Budget per call and per user, caps, target time to first token | [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
+| 10 | Observability | What is logged, where, how long, and who reviews it | [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
 | 11 | Privacy | What data is sent to which provider, retention, consent wording | [09-guardrails.md](09-guardrails.md) |
 
 ## Interview

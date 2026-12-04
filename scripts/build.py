@@ -15,6 +15,7 @@ Standard library only. No network access.
 from __future__ import annotations
 
 import filecmp
+import re
 import shutil
 import sys
 import tempfile
@@ -52,11 +53,11 @@ PUBLISHERS = {
     "vercel-react-best-practices": "vercel-labs/agent-skills",
     "vercel-react-native-skills": "vercel-labs/agent-skills",
     "deploy-to-vercel": "vercel-labs/agent-skills",
-    "apple-design": "adrianabelarde/design-exploration",
-    "animation-vocabulary": "adrianabelarde/design-exploration",
-    "find-animation-opportunities": "adrianabelarde/design-exploration",
-    "improve-animations": "adrianabelarde/design-exploration",
-    "review-animations": "adrianabelarde/design-exploration",
+    "apple-design": "emilkowalski/skills",
+    "animation-vocabulary": "emilkowalski/skills",
+    "find-animation-opportunities": "emilkowalski/skills",
+    "improve-animations": "emilkowalski/skills",
+    "review-animations": "emilkowalski/skills",
     "supabase-postgres-best-practices": "supabase/agent-skills",
     "neon-postgres": "neondatabase/agent-skills",
     "stripe-best-practices": "stripe/ai",
@@ -197,7 +198,7 @@ STAGE_DETAIL = {
             "Build search foundations here: metadata, structured data, sitemap, analytics events.",
             "Update progress.md and the sprint log after each task. Hand the sprint to every-verify; never approve your own work.",
         ],
-        "outputs": ["code and tests", "progress.md", "docs/06-development/conventions.md", "docs/06-development/sprint-logs/sprint-NN.md"],
+        "outputs": ["progress.md", "docs/06-development/conventions.md", "docs/06-development/sprint-logs/sprint-NN.md"],
         "gate": "typecheck, lint, and tests pass and the app runs",
         "interview": False,
     },
@@ -288,7 +289,7 @@ SUPPORT = {
 1. Check for an existing `.everysprint/state.json`. If it exists, show the current settings and ask whether to change them; do not overwrite silently.
 2. Read the repository first (README, package files, existing docs) so you do not ask what is already known.
 3. Ask these questions one at a time, each with options and a recommended answer:
-   1. Project type: website, web app or system, AI product, mobile app, or other.
+   1. Project type: website, web app, mobile app, AI product, or other (stored as `website`, `web-app`, `mobile-app`, `ai-product`, `other`).
    2. Mode: lite (WORKFLOW.md only) or full (WORKFLOW.md plus detailed stage files). Recommend lite for small websites, full otherwise.
    3. Does the product call a language model? This switches the AI Engineering track on or off.
    4. Chat style: focus (answer first, one question at a time, short blocks) or standard. Recommend focus.
@@ -303,7 +304,7 @@ SUPPORT = {
    ```json
    {
      "kit": "everysprint",
-     "version": "1.0.0",
+     "version": "1.0.1",
      "mode": "lite",
      "projectType": "website",
      "tracks": { "design": true, "ai": false },
@@ -462,6 +463,8 @@ def stage_skill(cmd: str, num: int, title: str, stage_file: str, tmpl: str) -> t
 
     steps = "\n".join(f"{i}. {s}" for i, s in enumerate(d["steps"], 1))
     outputs = "\n".join(f"- `{o}`" for o in d["outputs"])
+    if cmd == "build":
+        outputs = "- Code and tests\n" + outputs
     interview = (
         "\n## Interview\n\nThis stage opens with a live interview. Ask in the conversation, never in a file. "
         "Read the repository and earlier documents first. One decision per question, two to four options with the "
@@ -515,6 +518,8 @@ The gate passes when **{d['gate']}**.
 
 def support_skill(cmd: str) -> tuple[str, list[str]]:
     s = SUPPORT[cmd]
+    # Merge with a body that already has its own Rules section.
+    rules = COMMON_RULES.split("\n", 2)[2] if "## Rules" in s["body"] else COMMON_RULES
     body = f"""---
 name: every-{cmd}
 description: {s['description']}
@@ -524,7 +529,7 @@ description: {s['description']}
 
 {COMMON_START if cmd not in ('setup',) else ''}
 {s['body']}
-{COMMON_RULES}"""
+{rules}"""
     return body, s["refs"]
 
 
@@ -534,7 +539,7 @@ def command_md(cmd: str, desc: str, hint: str) -> str:
 description: {desc}
 {hint_line}---
 
-Load the `every-{cmd}` skill from the EverySprint plugin with the Skill tool and follow it exactly.
+Load the `every-{cmd}` skill from the EverySprint plugin (listed as `every:every-{cmd}`) with the Skill tool and follow it exactly.
 
 If the skill cannot be loaded, read `skills/every-{cmd}/SKILL.md` from the EverySprint plugin directory and follow it.
 
@@ -590,8 +595,40 @@ def generate(out: Path) -> None:
         (sdir / "SKILL.md").write_text(body.rstrip() + "\n")
         for r in refs:
             copy_ref(r, sdir / "references")
+        rewrite_links(sdir / "references")
         (out / "commands" / f"{cmd}.md").write_text(command_md(cmd, short_desc(cmd), hint))
         (out / "commands" / "every" / f"{cmd}.toml").write_text(command_toml(cmd, short_desc(cmd)))
+
+
+REPO_URL = "https://github.com/kienserapio/everysprint"
+MD_LINK = re.compile(r"(\[[^\]]*\]\()([^)\s]+)(\))")
+
+
+def rewrite_links(refs_root: Path) -> None:
+    """Point links to files that are not bundled with a skill at the public repository."""
+    for md in refs_root.rglob("*.md"):
+        repo_rel = md.relative_to(refs_root)
+
+        def fix(m: re.Match) -> str:
+            target = m.group(2)
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                return m.group(0)
+            path, _, anchor = target.partition("#")
+            if not path or (md.parent / path).exists():
+                return m.group(0)
+            resolved = (ROOT / repo_rel.parent / path).resolve()
+            try:
+                rel = resolved.relative_to(ROOT).as_posix()
+            except ValueError:
+                return m.group(0)
+            kind = "tree" if resolved.is_dir() else "blob"
+            url = f"{REPO_URL}/{kind}/main/{rel}" + (f"#{anchor}" if anchor else "")
+            return f"{m.group(1)}{url}{m.group(3)}"
+
+        text = md.read_text()
+        new = MD_LINK.sub(fix, text)
+        if new != text:
+            md.write_text(new)
 
 
 def same_tree(a: Path, b: Path) -> bool:

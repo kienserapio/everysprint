@@ -13,8 +13,8 @@ Most poor RAG answers are retrieval failures, not generation failures. This file
 | Stage | Use |
 |---|---|
 | [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Decide whether to use retrieval, the store, the search method, and access control. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build ingestion, search, and grounded generation. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Run retrieval evals and access-control tests. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build ingestion, search, and grounded generation. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Run retrieval evals and access-control tests. |
 
 ## Decisions to make
 
@@ -198,7 +198,7 @@ Procedure:
 2. Establish a baseline with exact search and no reranker.
 3. Change one thing at a time: chunking, embedding model, hybrid, reranker, index settings.
 4. Favor recall at the candidate stage and precision after reranking.
-5. Then evaluate the final answers for correctness and groundedness. See [08-evals.md](08-evals.md).
+5. Then evaluate the final answers for correctness and groundedness. See [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 6. When an answer is wrong, check retrieval first. If the needed chunk was not retrieved, no prompt change will fix it.
 
 Record the target, for example "recall at 20 of at least 0.9 on the retrieval set", in the spec's Evals section.

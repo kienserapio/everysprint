@@ -273,4 +273,4 @@ Stage 3 (Architecture and Systems Engineering) needs:
 - Which tracks are on.
 - Any technical notes set aside during the interview.
 
-Continue with [03-architecture-and-systems-engineering.md](03-architecture-and-systems-engineering.md).
+Continue with [03-architecture-and-systems-engineering.md](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md).

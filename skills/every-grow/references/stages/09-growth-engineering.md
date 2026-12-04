@@ -262,17 +262,17 @@ Starting points are in [../templates/09-growth/](../templates/09-growth/).
 
 The track adds no new documents here. Growth changes to the interface must still follow it:
 
-- New pages and test variants use the tokens and components in the design system: [../tracks/design-engineering/05-design-system.md](../tracks/design-engineering/05-design-system.md).
-- Every variant passes design verification before release: [../tracks/design-engineering/09-design-verification.md](../tracks/design-engineering/09-design-verification.md).
+- New pages and test variants use the tokens and components in the design system: [../tracks/design-engineering/05-design-system.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/05-design-system.md).
+- Every variant passes design verification before release: [../tracks/design-engineering/09-design-verification.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/09-design-verification.md).
 
-Conversion pressure is not a reason to break accessibility or to mislead users. Patterns that trick users are out of bounds; see [../tracks/design-engineering/principles.md](../tracks/design-engineering/principles.md).
+Conversion pressure is not a reason to break accessibility or to mislead users. Patterns that trick users are out of bounds; see [../tracks/design-engineering/principles.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/principles.md).
 
 ## AI Engineering in this stage
 
 On when the product calls a model. The track adds two things:
 
-- Quality and cost as growth metrics: track evaluation scores, cost per active user, and latency alongside conversion, using [../tracks/ai-engineering/10-cost-latency-observability.md](../tracks/ai-engineering/10-cost-latency-observability.md).
-- Prompt or model changes made to improve a growth metric are rerun through the evaluation set first: [../tracks/ai-engineering/08-evals.md](../tracks/ai-engineering/08-evals.md).
+- Quality and cost as growth metrics: track evaluation scores, cost per active user, and latency alongside conversion, using [../tracks/ai-engineering/10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
+- Prompt or model changes made to improve a growth metric are rerun through the evaluation set first: [../tracks/ai-engineering/08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 
 ## Common failure modes
 
@@ -297,4 +297,4 @@ Stage 9 is the last stage, and it loops. After each measured period:
 - Scope changes go to the user through `/every:amend`.
 - New evidence about users and competitors is added to `docs/01-discovery/` for the next cycle.
 
-See the full stage list in [README.md](README.md).
+See the full stage list in [README.md](https://github.com/kienserapio/everysprint/blob/main/stages/README.md).

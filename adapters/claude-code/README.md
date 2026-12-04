@@ -150,6 +150,7 @@ Removing the marketplace also uninstalls every plugin installed from it. Your pr
 - Plugin subagents cannot set their own hooks, MCP servers, or permission mode.
 - All subagents use Claude models, so cross-family review needs a second tool.
 - Project-scope installs record the plugin in `.claude/settings.json`, but each collaborator still runs the install command once per clone.
+- Skills read their bundled `references/` files from the plugin's folder, which is outside your project. The first time, Claude Code asks permission to read it; allow it. In non-interactive runs (`claude -p`), add `--add-dir` with the plugin folder or the skill falls back to its own summary. Tested 2026-12-04.
 
 ## Sources
 

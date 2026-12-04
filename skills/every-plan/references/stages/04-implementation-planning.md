@@ -213,7 +213,7 @@ On when the project has an interface. The track adds no new document here, but i
 - Each interface sprint ends with a refinement task and a design verification task.
 - Motion work is planned as tasks, from `docs/05-design/motion-plan.md`, not left to the builder's taste.
 
-See [../tracks/design-engineering/07-interface-development.md](../tracks/design-engineering/07-interface-development.md), [../tracks/design-engineering/08-refinement.md](../tracks/design-engineering/08-refinement.md), and [../tracks/design-engineering/09-design-verification.md](../tracks/design-engineering/09-design-verification.md) for what those tasks contain.
+See [../tracks/design-engineering/07-interface-development.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/07-interface-development.md), [../tracks/design-engineering/08-refinement.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/08-refinement.md), and [../tracks/design-engineering/09-design-verification.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/09-design-verification.md) for what those tasks contain.
 
 ## AI Engineering in this stage
 
@@ -223,7 +223,7 @@ On when the product calls a model. The track adds evaluation planning:
 - Each AI task's acceptance checks include an evaluation result, not only "the feature works once".
 - Guardrail and cost-limit tasks are placed in the same sprint as the feature they protect.
 
-Follow [../tracks/ai-engineering/08-evals.md](../tracks/ai-engineering/08-evals.md). Evaluation files live in `docs/ai/evals/`.
+Follow [../tracks/ai-engineering/08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md). Evaluation files live in `docs/ai/evals/`.
 
 ## Common failure modes
 
@@ -248,4 +248,4 @@ Stage 6 (Agentic Development) needs:
 - `test-plan.md`.
 - The dependency order and the parallel markings.
 
-Continue with [05-design-engineering.md](05-design-engineering.md).
+Continue with [05-design-engineering.md](https://github.com/kienserapio/everysprint/blob/main/stages/05-design-engineering.md).

@@ -38,7 +38,7 @@ Load these before working if they are installed. Do not wait to be asked. If non
 | `shadcn` | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |
 | `emil-design-eng` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `better-ui` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
-| `apple-design` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) |
+| `apple-design` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `vercel-react-native-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
@@ -53,7 +53,7 @@ Load these before working if they are installed. Do not wait to be asked. If non
 
 ## Outputs
 
-- `code and tests`
+- Code and tests
 - `progress.md`
 - `docs/06-development/conventions.md`
 - `docs/06-development/sprint-logs/sprint-NN.md`

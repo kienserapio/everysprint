@@ -14,7 +14,7 @@ This step produces two or three distinct directions, one chosen direction, and a
 
 ## Inputs
 
-- `docs/02-requirements/personas.md` from [step 1](01-user-research.md).
+- `docs/02-requirements/personas.md` from [step 1](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/01-user-research.md).
 - `docs/01-discovery/competitors.md`, including the product teardown.
 - The draft scope from the stage 2 interview.
 - Any existing brand material the user supplies.
@@ -59,7 +59,7 @@ Ask one question at a time. Skip a question when an earlier answer or an existin
 9. What is the one moment in the product that must feel best?
 10. Are there accessibility, language, or device needs that are not negotiable?
 
-Answers are recorded as given. If the user does not know, record "undecided" and carry the question to [step 4](04-visual-reference.md).
+Answers are recorded as given. If the user does not know, record "undecided" and carry the question to [step 4](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/04-visual-reference.md).
 
 ## Direction format
 
@@ -102,6 +102,6 @@ A direction describes behavior and priorities. It contains no color names, typef
 | Directions differ only in surface | Swapping their names changes nothing in the flows | Rewrite so each has a different principle and trade-off |
 | The agent chose the direction | No user decision is logged | Present the table again and wait for the user's answer |
 | The direction is a list of adjectives | No principle that could settle a real disagreement | Rewrite the principle as a rule: "When X conflicts with Y, X wins" |
-| Visual decisions made too early | The direction names colors, typefaces, or a style | Remove them; they belong to [step 5](05-design-system.md) |
+| Visual decisions made too early | The direction names colors, typefaces, or a style | Remove them; they belong to [step 5](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/05-design-system.md) |
 | Rejected directions not recorded | The same debate restarts in a later stage | Append them to `docs/DECISIONS.md` with reasons |
 | An existing brand was ignored | The direction contradicts supplied brand material | Return to procedure step 1 |

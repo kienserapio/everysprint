@@ -67,7 +67,7 @@ Recommended skills (load if installed). The procedure below is complete without 
 | `systematic-debugging` | [obra/superpowers](https://github.com/obra/superpowers) | A method for isolating the cause of a failure (for the fixer) |
 | `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) | A code review routine |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | An interface guidelines checklist |
-| `review-animations` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A review routine for motion code |
+| `review-animations` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A review routine for motion code |
 | `audit-website` | [squirrelscan/skills](https://github.com/squirrelscan/skills) | A site audit for technical and content issues |
 
 ## Procedure

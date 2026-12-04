@@ -58,9 +58,9 @@ Recommended skills (load if installed). The procedure below is complete without 
 |---|---|---|
 | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A reference of styles, palettes, and interface guidelines to draw options from |
 | `shadcn` | [shadcn/ui](https://github.com/shadcn-ui/ui) | Component discovery and usage when that component foundation is chosen |
-| `apple-design` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Guidance on physical, gesture-aware interaction and motion |
-| `animation-vocabulary` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Shared terms for describing motion |
-| `find-animation-opportunities` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A routine for locating where motion helps |
+| `apple-design` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Guidance on physical, gesture-aware interaction and motion |
+| `animation-vocabulary` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Shared terms for describing motion |
+| `find-animation-opportunities` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A routine for locating where motion helps |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | A checklist of web interface guidelines |
 | `unslop-ui` | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | Help spotting generic, default-looking interface output |
 
@@ -242,7 +242,7 @@ Track files 01 to 03 feed this stage from stages 1 to 3. Files 07 to 09 continue
 
 On when the product calls a model. The track adds no document here, but AI features need their own states in the UX specification: waiting or streaming, partial output, low-confidence or refused output, failure, and how the user corrects or retries.
 
-Design those states from the behavior decided in [../tracks/ai-engineering/01-framing.md](../tracks/ai-engineering/01-framing.md) and the limits in [../tracks/ai-engineering/09-guardrails.md](../tracks/ai-engineering/09-guardrails.md).
+Design those states from the behavior decided in [../tracks/ai-engineering/01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md) and the limits in [../tracks/ai-engineering/09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md).
 
 ## Common failure modes
 
@@ -266,4 +266,4 @@ Stage 6 (Agentic Development) needs:
 - `motion-plan.md`.
 - Any new ADRs for interface libraries.
 
-Stage 4 finalizes its interface tasks against these documents. Continue with [06-agentic-development.md](06-agentic-development.md).
+Stage 4 finalizes its interface tasks against these documents. Continue with [06-agentic-development.md](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md).

@@ -8,15 +8,15 @@ Model names, prices, and limits change every few months. A project that hard-cod
 
 The result is section 3 of `docs/ai/ai-spec.md` and an ADR for the model and provider choice.
 
-This file covers models used by the shipped product. Models used by the coding agent that builds the product are covered in [guides/MODELS.md](../../guides/MODELS.md).
+This file covers models used by the shipped product. Models used by the coding agent that builds the product are covered in [guides/MODELS.md](https://github.com/kienserapio/everysprint/blob/main/guides/MODELS.md).
 
 ## When it applies
 
 | Stage | Use |
 |---|---|
 | [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Choose tiers, providers, routing, and fallback. Write the ADR. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build the provider interface, routing, retries, and fallback. |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Re-evaluate when a model is released, repriced, or retired. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build the provider interface, routing, retries, and fallback. |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Re-evaluate when a model is released, repriced, or retired. |
 
 ## Decisions to make
 
@@ -59,7 +59,7 @@ Use three tiers and assign by evidence. The names below are roles. Map them to a
 
 OpenAI's agent guide describes the selection method this track follows:
 
-1. Build the eval set first. See [08-evals.md](08-evals.md).
+1. Build the eval set first. See [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 2. Run every call site on the strongest available model to set a quality baseline.
 3. Swap in smaller models one call site at a time.
 4. Keep the smallest model that still meets the pass bar.
@@ -83,7 +83,7 @@ Rules for routing:
 
 - Evaluate the router itself. A misroute is a quality bug.
 - Count the router's cost and latency. A classifier call that saves little is not worth it.
-- Log the tier chosen for every request. See [10-cost-latency-observability.md](10-cost-latency-observability.md).
+- Log the tier chosen for every request. See [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 
 ## Step 4: Design fallback
 
@@ -93,7 +93,7 @@ The app must never hang or crash on a model error. Decide the behavior for each 
 |---|---|---|
 | Rate limited (HTTP 429) | Wait as the provider's retry header states, then retry | Fall back to a second model or provider |
 | Timeout or server error | Retry once with backoff | Fall back, then show the plain failure message |
-| Output invalid or truncated | Retry with the error included. See [07-structured-outputs.md](07-structured-outputs.md) | Escalate one tier, then fail |
+| Output invalid or truncated | Retry with the error included. See [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) | Escalate one tier, then fail |
 | Refusal | Do not retry blindly | Show the designed refusal message. See [09-guardrails.md](09-guardrails.md) |
 | Context too long | Trim or compact. See [04-context-engineering.md](04-context-engineering.md) | Fail with a clear message |
 | Budget cap reached | Do not call | Show the cap message |

@@ -170,4 +170,4 @@ Examples of behavior, independent of look:
 - [motion.md](motion.md): timing, easing, springs, reduced motion.
 - [principles.md](principles.md): states and indicators.
 - [08-refinement.md](08-refinement.md): where this is applied.
-- [libraries.md](libraries.md): motion libraries.
+- [libraries.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/libraries.md): motion libraries.

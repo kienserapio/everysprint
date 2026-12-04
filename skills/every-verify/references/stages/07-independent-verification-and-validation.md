@@ -67,7 +67,7 @@ Recommended skills (load if installed). The procedure below is complete without 
 | `systematic-debugging` | [obra/superpowers](https://github.com/obra/superpowers) | A method for isolating the cause of a failure (for the fixer) |
 | `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) | A code review routine |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | An interface guidelines checklist |
-| `review-animations` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A review routine for motion code |
+| `review-animations` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A review routine for motion code |
 | `audit-website` | [squirrelscan/skills](https://github.com/squirrelscan/skills) | A site audit for technical and content issues |
 
 ## Procedure
@@ -269,7 +269,7 @@ On when the sprint touched a model call. The verifier adds these checks:
 
 - Run the evaluation set and compare with the threshold in the AI specification: [../tracks/ai-engineering/08-evals.md](../tracks/ai-engineering/08-evals.md).
 - Probe the guardrails with hostile and off-topic input, including instructions hidden in user-supplied content: [../tracks/ai-engineering/09-guardrails.md](../tracks/ai-engineering/09-guardrails.md).
-- Confirm cost limits, timeouts, and tracing are in place: [../tracks/ai-engineering/10-cost-latency-observability.md](../tracks/ai-engineering/10-cost-latency-observability.md).
+- Confirm cost limits, timeouts, and tracing are in place: [../tracks/ai-engineering/10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 
 An evaluation score below threshold is a blocker.
 
@@ -295,4 +295,4 @@ Stage 6 receives the next sprint when this one closes. When the sprints planned 
 - The list of waivers and known gaps.
 - The synced `infrastructure.md` and the security model.
 
-Continue with [08-deployment-engineering-and-operations.md](08-deployment-engineering-and-operations.md).
+Continue with [08-deployment-engineering-and-operations.md](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md).

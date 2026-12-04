@@ -16,15 +16,15 @@ The steps run across five lifecycle stages. Each step has one output and one gat
 
 | Step | Runs in stage | Output | Gate | File |
 |---|---|---|---|---|
-| 1. User research | [1 Discovery](../../stages/01-discovery.md) | `docs/02-requirements/personas.md`, product teardown in `docs/01-discovery/competitors.md` | Every persona has one primary task | [01-user-research.md](01-user-research.md) |
-| 2. Concept ideation | [2 Requirements Definition](../../stages/02-requirements-definition.md) | Chosen and rejected directions in `docs/DECISIONS.md` | The user picks the direction | [02-concept-ideation.md](02-concept-ideation.md) |
-| 3. Experience architecture | [2 Requirements Definition](../../stages/02-requirements-definition.md) | `docs/05-design/ux-spec.md` | Every persona task can be finished in the flows | [03-experience-architecture.md](03-experience-architecture.md) |
+| 1. User research | [1 Discovery](https://github.com/kienserapio/everysprint/blob/main/stages/01-discovery.md) | `docs/02-requirements/personas.md`, product teardown in `docs/01-discovery/competitors.md` | Every persona has one primary task | [01-user-research.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/01-user-research.md) |
+| 2. Concept ideation | [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | Chosen and rejected directions in `docs/DECISIONS.md` | The user picks the direction | [02-concept-ideation.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/02-concept-ideation.md) |
+| 3. Experience architecture | [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | `docs/05-design/ux-spec.md` | Every persona task can be finished in the flows | [03-experience-architecture.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/03-experience-architecture.md) |
 | 4. Visual reference | [5 Design Engineering](../../stages/05-design-engineering.md) | Reference board in `docs/05-design/references/` | Every reference states what to take from it | [04-visual-reference.md](04-visual-reference.md) |
 | 5. Design system | [5 Design Engineering](../../stages/05-design-engineering.md) | `docs/05-design/design-system.md`, `docs/05-design/motion-plan.md` | The user approves it; contrast passes WCAG 2.2 AA | [05-design-system.md](05-design-system.md) |
 | 6. Component and library selection | [5 Design Engineering](../../stages/05-design-engineering.md) | `docs/05-design/component-inventory.md` | No component without a source; no library default colors or fonts | [06-component-and-library-selection.md](06-component-and-library-selection.md) |
-| 7. Interface development | [6 Agentic Development](../../stages/06-agentic-development.md) | Working interface, screenshots at three widths | Matches the references and the tokens; all states present | [07-interface-development.md](07-interface-development.md) |
-| 8. Refinement | [6 Agentic Development](../../stages/06-agentic-development.md) | Refined interface, updated motion plan | Nothing animates that is used 100 or more times a day | [08-refinement.md](08-refinement.md) |
-| 9. Design verification | [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | `docs/07-verification/sprint-NN-design-qa.md` | Zero open blockers | [09-design-verification.md](09-design-verification.md) |
+| 7. Interface development | [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Working interface, screenshots at three widths | Matches the references and the tokens; all states present | [07-interface-development.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/07-interface-development.md) |
+| 8. Refinement | [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Refined interface, updated motion plan | Nothing animates that is used 100 or more times a day | [08-refinement.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/08-refinement.md) |
+| 9. Design verification | [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | `docs/07-verification/sprint-NN-design-qa.md` | Zero open blockers | [09-design-verification.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/09-design-verification.md) |
 
 Stages 3, 4, 8, and 9 have no track step. They still honor the outputs: the architecture respects the UX spec, sprints schedule interface work, and growth changes follow the design system.
 
@@ -36,7 +36,7 @@ These four files hold the rules that the step files point to. Steps 5 to 9 depen
 |---|---|
 | [principles.md](principles.md) | Hierarchy, spacing, words, layout, states, responsiveness, accessibility, indicators, visualization, content |
 | [motion.md](motion.md) | When to animate, duration ranges, easing, physicality, springs, performance, reduced motion |
-| [interaction-feel.md](interaction-feel.md) | Feedback on hover, press, and success; sound and haptics; thresholds and restraint |
+| [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md) | Feedback on hover, press, and success; sound and haptics; thresholds and restraint |
 | [libraries.md](libraries.md) | A neutral catalog of component, motion, and icon libraries by need |
 
 ## How the track switches on
@@ -80,7 +80,7 @@ The design-verifier is an independent verifier. It runs with fresh context, repo
 
 Each step file lists recommended skills from other publishers. They are loaded if installed and are never required.
 
-Every step file contains full instructions, so the track works with none of them installed. The full list is in [RECOMMENDED-SKILLS.md](../../guides/RECOMMENDED-SKILLS.md).
+Every step file contains full instructions, so the track works with none of them installed. The full list is in [RECOMMENDED-SKILLS.md](https://github.com/kienserapio/everysprint/blob/main/guides/RECOMMENDED-SKILLS.md).
 
 ## Project files the track produces
 

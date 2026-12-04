@@ -191,4 +191,4 @@ Report format:
 | better-ui | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | unslop-ui | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) |
 | web-design-guidelines, vercel-react-best-practices, vercel-react-native-skills | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
-| apple-design, find-animation-opportunities, improve-animations, review-animations | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) |
+| apple-design, find-animation-opportunities, improve-animations, review-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) |

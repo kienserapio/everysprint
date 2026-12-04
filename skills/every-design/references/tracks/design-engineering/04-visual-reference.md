@@ -26,7 +26,7 @@ Load if installed. The procedure below is complete without them.
 
 | Skill | Publisher | What it adds |
 |---|---|---|
-| animation-vocabulary | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Precise names for motion, so a motion reference can be described exactly |
+| animation-vocabulary | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Precise names for motion, so a motion reference can be described exactly |
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A broad catalog of interface patterns to compare references against |
 
 ## Rules for references

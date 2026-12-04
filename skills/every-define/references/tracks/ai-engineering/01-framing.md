@@ -13,7 +13,7 @@ The result is sections 1 and 2 of `docs/ai/ai-spec.md` and one architecture deci
 | Stage | Use |
 |---|---|
 | [2 Requirements Definition](../../stages/02-requirements-definition.md) | Decide whether a model is needed. Write purpose, behavior, and failure handling. |
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Choose the autonomy level and record it in an ADR. |
+| [3 Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | Choose the autonomy level and record it in an ADR. |
 | Any later stage | Revisit when someone proposes adding autonomy. |
 
 ## Decisions to make
@@ -33,7 +33,7 @@ Apply the test in order and stop at the first row that fits.
 |---|---|---|
 | Lookup, arithmetic, sorting, filtering, or validation against known rules | Ordinary code | Exact, free, instant, testable |
 | Matching text against a small fixed vocabulary | Keyword rules or a lookup table | Deterministic and easy to audit |
-| Search over text where exact words matter | Full-text search | No model cost. See [05-retrieval.md](05-retrieval.md) |
+| Search over text where exact words matter | Full-text search | No model cost. See [05-retrieval.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/05-retrieval.md) |
 | Open text in, one of a few labels or fields out | One model call with a schema | Judgment is needed, autonomy is not |
 | Open text in, open text out | One model call, possibly with retrieval | Generation is the model's strength |
 | Several steps, known in advance | A workflow of model calls | Steps are fixed, so code controls the order |
@@ -48,7 +48,7 @@ Both Anthropic and OpenAI give the same advice: begin with the simplest design a
 In practice:
 
 1. Build one call with a clear prompt and a handful of real inputs.
-2. Write the first eval cases from the interview examples. See [08-evals.md](08-evals.md).
+2. Write the first eval cases from the interview examples. See [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 3. Measure. Move up one level only if the evals fail for a reason the next level fixes.
 4. Record each move up as an ADR with the eval numbers before and after.
 
@@ -68,7 +68,7 @@ Anthropic separates two kinds of system. A **workflow** runs model calls along p
 
 ### Workflow patterns at level 3
 
-These are the five workflow patterns Anthropic describes. [06-tools-and-agents.md](06-tools-and-agents.md) covers how to build each.
+These are the five workflow patterns Anthropic describes. [06-tools-and-agents.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/06-tools-and-agents.md) covers how to build each.
 
 | Pattern | Shape | Fits |
 |---|---|---|
@@ -125,7 +125,7 @@ The interview question "what happens when it is wrong, and who notices" must hav
 
 1. List the ways the output can be wrong: false, incomplete, off-topic, unsafe, malformed, slow, or absent.
 2. For each, write what the user sees and what the system does.
-3. Name who reviews failures and how often. See [10-cost-latency-observability.md](10-cost-latency-observability.md).
+3. Name who reviews failures and how often. See [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 4. Give the model a permitted way to say it does not know.
 
 ## What to record
@@ -163,7 +163,7 @@ Human points: <review, approval, escalation, sampling>
 | A model does what a query could do | The prompt asks for a count, a sort, or a lookup | Replace with code. Keep the model for the open-text part only |
 | Agent chosen first | No ADR compares it with a workflow | Build the workflow version, run the evals, compare |
 | Several agents where one would do | Agents pass messages but never disagree or work in parallel | Merge into one agent with clearer tools |
-| No stop condition | Runs vary wildly in step count and cost | Add a step limit and escalation. See [06-tools-and-agents.md](06-tools-and-agents.md) |
+| No stop condition | Runs vary wildly in step count and cost | Add a step limit and escalation. See [06-tools-and-agents.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/06-tools-and-agents.md) |
 | Approval fatigue | Users approve in under a second, every time | Approve fewer, higher-risk actions, and show a clearer summary |
 | Silent wrong answers | No one can say how often the output is wrong | Add sampling review and a quality metric |
 | Forced answers | The model invents content when it lacks facts | Allow and test an explicit "not enough information" reply |

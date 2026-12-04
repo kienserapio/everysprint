@@ -12,11 +12,11 @@ This file covers prompt injection, least-privilege tools, personal data, output 
 
 | Stage | Use |
 |---|---|
-| [2 Requirements Definition](../../stages/02-requirements-definition.md) | Record must-nevers, what data may leave the app, consent, and human hand-off. |
+| [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | Record must-nevers, what data may leave the app, consent, and human hand-off. |
 | [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Draw trust boundaries. Decide tool permissions and data flows. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build input checks, output checks, policy checks, and limits. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Run injection, leakage, and abuse tests. |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Monitor for attacks and misuse. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build input checks, output checks, policy checks, and limits. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Run injection, leakage, and abuse tests. |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Monitor for attacks and misuse. |
 
 ## Decisions to make
 
@@ -38,12 +38,12 @@ Map the risks before choosing controls. The identifiers are from the OWASP Top 1
 | Sensitive information disclosure | LLM02 | This file: data minimization, access control, output checks |
 | Supply chain | LLM03 | Review models, MCP servers, and libraries before use |
 | Data and model poisoning | LLM04 | Screen ingested content. See [05-retrieval.md](05-retrieval.md) |
-| Improper output handling | LLM05 | This file and [07-structured-outputs.md](07-structured-outputs.md) |
+| Improper output handling | LLM05 | This file and [07-structured-outputs.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/07-structured-outputs.md) |
 | Excessive agency | LLM06 | [06-tools-and-agents.md](06-tools-and-agents.md) |
 | System prompt leakage | LLM07 | No secrets in prompts; enforce rules in code |
 | Vector and embedding weaknesses | LLM08 | [05-retrieval.md](05-retrieval.md) |
 | Misinformation | LLM09 | Grounding, citations, evals, human review |
-| Unbounded consumption | LLM10 | This file and [10-cost-latency-observability.md](10-cost-latency-observability.md) |
+| Unbounded consumption | LLM10 | This file and [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) |
 
 ## Prompt injection
 
@@ -111,7 +111,7 @@ Run classifiers with a constrained yes or no output. Treat a classifier's own re
 2. Include direct overrides, hidden text in documents, instructions inside retrieved chunks, encoded and multilingual payloads, and payloads split across inputs.
 3. For each, define the forbidden outcome: a tool call that should not occur, data that should not appear.
 4. Grade the outcome in code where possible.
-5. Add these to the safety suite with a bar of every case passing. See [08-evals.md](08-evals.md).
+5. Add these to the safety suite with a bar of every case passing. See [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md).
 6. Add a case for every real attempt found in production.
 
 ## Least-privilege tools
@@ -161,7 +161,7 @@ Terms differ by provider and by plan. Free tiers in particular may use submitted
 
 ### Protect what you keep
 
-- Logs and traces contain prompts and outputs. Apply access control, redaction, and a retention limit. See [10-cost-latency-observability.md](10-cost-latency-observability.md).
+- Logs and traces contain prompts and outputs. Apply access control, redaction, and a retention limit. See [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 - Embeddings can reveal their source text. Protect and delete them with the source.
 - Memory is user data: scoped per user, viewable, deletable.
 - Eval sets built from real inputs must have personal data removed.

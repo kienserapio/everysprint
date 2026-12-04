@@ -1,6 +1,6 @@
 {
   "name": "everysprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "EverySprint agent kit: skills and commands that take a project from idea to growth in nine gated stages.",
   "contextFileName": "GEMINI.md"
 }

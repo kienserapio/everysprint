@@ -200,7 +200,7 @@ Follow [../tracks/design-engineering/01-user-research.md](../tracks/design-engin
 
 On only when the product is expected to call a model. The track adds a feasibility check: whether a model is needed at all, what a simpler non-model solution would look like, and what failure would cost the user.
 
-Follow [../tracks/ai-engineering/01-framing.md](../tracks/ai-engineering/01-framing.md). Model capabilities, prices, and limits change often, so each such claim needs a source link and a checked date.
+Follow [../tracks/ai-engineering/01-framing.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/01-framing.md). Model capabilities, prices, and limits change often, so each such claim needs a source link and a checked date.
 
 ## Common failure modes
 
@@ -223,4 +223,4 @@ Stage 2 (Requirements Definition) needs:
 - The list of questions for the requirements interview.
 - `competitors.md`, as input to the ideation step.
 
-Continue with [02-requirements-definition.md](02-requirements-definition.md).
+Continue with [02-requirements-definition.md](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md).

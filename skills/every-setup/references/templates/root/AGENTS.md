@@ -10,7 +10,7 @@ This file holds the rules every coding agent follows in this repository. Keep it
 |---|---|
 | Current stage | <1-9> (<stage name>) |
 | Mode | <lite \| full> |
-| Project type | <marketing site \| web app \| mobile app \| API or service \| AI product> |
+| Project type | <website \| web app \| mobile app \| AI product \| other> |
 | Design Engineering track | <on \| off> |
 | AI Engineering track | <on \| off> |
 | Design system source | <`docs/05-design/design-system.md` \| link to an external design file \| none> |

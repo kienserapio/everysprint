@@ -4,11 +4,11 @@
 
 **An open-source agent kit that takes a project from idea to growth in nine gated stages.**
 
-Skills, commands, and subagents for Claude Code, Codex CLI, Gemini CLI, OpenCode, and any agent that reads `AGENTS.md`.
+Skills, commands, and subagents for Claude Code, Codex CLI, Gemini CLI, OpenCode, and any agent that supports Agent Skills or can follow a rules file.
 
 [![CI](https://github.com/kienserapio/everysprint/actions/workflows/ci.yml/badge.svg)](https://github.com/kienserapio/everysprint/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-black.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-black.svg)](CHANGELOG.md)
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Commands](#commands) · [Stages](#the-nine-stages) · [Install](#install) · [FAQ](#frequently-asked-questions)
 
@@ -239,7 +239,7 @@ A packaged set of instructions an AI coding agent follows: skills (reusable proc
 
 ### Which AI coding tools does EverySprint work with?
 
-Claude Code, Codex CLI, Gemini CLI, and OpenCode have adapters. Any agent that reads `AGENTS.md` or Agent Skills can use it, and any agent at all can follow `WORKFLOW.md`.
+Claude Code, Codex CLI, Gemini CLI, and OpenCode have adapters. Any agent that supports Agent Skills can install the skills, and any other agent can follow `WORKFLOW.md` copied into its rules file (see the [generic adapter](adapters/generic/README.md)).
 
 ### Do I need to install other skills?
 

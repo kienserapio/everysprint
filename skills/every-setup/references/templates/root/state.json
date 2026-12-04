@@ -1,8 +1,8 @@
 {
   "kit": "everysprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mode": "lite",
-  "projectType": "<marketing-site | web-app | mobile-app | service | ai-product>",
+  "projectType": "<website | web-app | mobile-app | ai-product | other>",
   "tracks": {
     "design": true,
     "ai": false

@@ -12,9 +12,9 @@ This file covers schema design, validation, retry behavior, and the choice betwe
 
 | Stage | Use |
 |---|---|
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | List which call sites return machine-read output, and sketch each schema. |
+| [3 Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | List which call sites return machine-read output, and sketch each schema. |
 | [6 Agentic Development](../../stages/06-agentic-development.md) | Define schemas, validation, and retries. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Test invalid, truncated, and refused responses. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Test invalid, truncated, and refused responses. |
 
 It applies to any response that is parsed, stored, routed on, or used as a tool input. Prose shown directly to a person does not need a schema.
 
@@ -105,7 +105,7 @@ Order of checks:
 3. **Schema.** Types, required fields, enums, no extras.
 4. **Code constraints.** Ranges, lengths, formats, cross-field rules.
 5. **Reference checks.** Every ID, citation, or name the output refers to must exist in what was supplied.
-6. **Safety.** Treat the validated values as untrusted input to the next system. Encode before rendering, and use parameterized queries. See [09-guardrails.md](09-guardrails.md).
+6. **Safety.** Treat the validated values as untrusted input to the next system. Encode before rendering, and use parameterized queries. See [09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md).
 
 Cases that providers document as possible even with schema-constrained output (checked 2026-12-03):
 
@@ -140,7 +140,7 @@ Rules:
 4. **Escalate once** to a stronger tier if the smaller model keeps failing, then stop.
 5. **Fail visibly.** After the last attempt, return a typed failure the interface can show. Never pass unvalidated output downstream.
 6. **Log every invalid response** with the model, prompt version, and schema version. A rising invalid rate is a signal to fix the prompt or schema.
-7. **Count retries in the cost budget.** See [10-cost-latency-observability.md](10-cost-latency-observability.md).
+7. **Count retries in the cost budget.** See [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 
 If one field fails often, fix the cause: clarify its description, add an example, simplify the type, or split the task into two calls.
 

@@ -247,7 +247,7 @@ On when the product calls a model. The track adds production controls for the AI
 - Alerts exist for cost spikes and error-rate spikes.
 - Model provider keys are separate for staging and production.
 
-Follow [../tracks/ai-engineering/10-cost-latency-observability.md](../tracks/ai-engineering/10-cost-latency-observability.md), and confirm the guardrails in [../tracks/ai-engineering/09-guardrails.md](../tracks/ai-engineering/09-guardrails.md) are active in production.
+Follow [../tracks/ai-engineering/10-cost-latency-observability.md](../tracks/ai-engineering/10-cost-latency-observability.md), and confirm the guardrails in [../tracks/ai-engineering/09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md) are active in production.
 
 ## Common failure modes
 
@@ -273,4 +273,4 @@ Stage 9 (Growth Engineering) needs:
 - Access to search and store consoles, when the user grants it.
 - The operations runbook, so growth experiments know how to release and roll back.
 
-Continue with [09-growth-engineering.md](09-growth-engineering.md).
+Continue with [09-growth-engineering.md](https://github.com/kienserapio/everysprint/blob/main/stages/09-growth-engineering.md).

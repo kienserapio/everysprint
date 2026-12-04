@@ -58,9 +58,9 @@ Recommended skills (load if installed). The procedure below is complete without 
 |---|---|---|
 | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A reference of styles, palettes, and interface guidelines to draw options from |
 | `shadcn` | [shadcn/ui](https://github.com/shadcn-ui/ui) | Component discovery and usage when that component foundation is chosen |
-| `apple-design` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Guidance on physical, gesture-aware interaction and motion |
-| `animation-vocabulary` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | Shared terms for describing motion |
-| `find-animation-opportunities` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A routine for locating where motion helps |
+| `apple-design` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Guidance on physical, gesture-aware interaction and motion |
+| `animation-vocabulary` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Shared terms for describing motion |
+| `find-animation-opportunities` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A routine for locating where motion helps |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | A checklist of web interface guidelines |
 | `unslop-ui` | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | Help spotting generic, default-looking interface output |
 

@@ -161,7 +161,7 @@ Source: <https://opencode.ai/docs/models/> and <https://opencode.ai/docs/agents/
 
 ### Multi-agent teams
 
-Set the provider and model on each role agent. Put the verifier on a different family than the developers. See the [multi-agent teams adapter](../adapters/openbot/README.md).
+Set the provider and model on each role agent. Put the verifier on a different family than the developers. See the [multi-agent teams adapter](https://github.com/kienserapio/everysprint/blob/main/adapters/openbot/README.md).
 
 ### Other agents
 
@@ -179,6 +179,6 @@ Examples as of 2026-12-03. These are illustrations of how each tool names its ti
 
 ## Related
 
-- [Capabilities by tool](CAPABILITIES.md)
-- [Adapters](../adapters/README.md)
+- [Capabilities by tool](https://github.com/kienserapio/everysprint/blob/main/guides/CAPABILITIES.md)
+- [Adapters](https://github.com/kienserapio/everysprint/blob/main/adapters/README.md)
 - [Workflow](../WORKFLOW.md)

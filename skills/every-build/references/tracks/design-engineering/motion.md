@@ -76,7 +76,7 @@ The default easing keywords are weak. A project usually defines its own stronger
 
 Motion is believable when it behaves like something in the real world.
 
-- **Never scale from zero.** Nothing in the real world appears from nothing. Start an entering element near 0.9 to 0.97 of its size, together with opacity from zero.
+- **Enter from slightly smaller, not from nothing.** An element that grows from zero size reads as artificial. Begin an entrance a little below full size (roughly 90 to 97 percent) while fading in. This convention is taught in Emil Kowalski's animation material; see Further reading.
 - **Origin matters.** A popover, dropdown, or tooltip grows from the control that opened it. A modal has no trigger position that matters, so it grows from the center.
 - **Press feedback.** A pressable element responds the moment it is pressed, typically with a slight scale down, and returns on release.
 - **Exits mirror entrances.** An element leaves toward where it came from.
@@ -196,4 +196,4 @@ The design system defines the tokens. The motion plan says where each is used.
 
 - [interaction-feel.md](interaction-feel.md): feedback, sound, and haptics.
 - [principles.md](principles.md): states, indicators, and accessibility.
-- [08-refinement.md](08-refinement.md) and [09-design-verification.md](09-design-verification.md): where these standards are applied and checked.
+- [08-refinement.md](08-refinement.md) and [09-design-verification.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/09-design-verification.md): where these standards are applied and checked.

@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE_DIRS = ["stages", "tracks", "templates", "guides", "agents", "adapters", "examples"]
+SOURCE_DIRS = ["stages", "tracks", "templates", "guides", "agents", "adapters", "examples", "skills"]
 ROOT_DOCS = ["README.md", "WORKFLOW.md", "AGENTS.md", "GEMINI.md", "CONTRIBUTING.md", "SECURITY.md", "CHANGELOG.md", "CODE_OF_CONDUCT.md"]
 
 LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")

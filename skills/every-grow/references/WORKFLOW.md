@@ -2,7 +2,7 @@
 
 EverySprint is an open-source agent kit of skills, commands, and subagents that takes a project from idea to growth in nine gated stages.
 
-This file is the complete workflow in one place. An agent that reads only this file can run the whole lifecycle; this is **lite mode**. In **full mode** the agent also loads the detailed file for the current stage from [`stages/`](stages/README.md) and the relevant [`tracks/`](tracks/).
+This file is the complete workflow in one place. An agent that reads only this file can run the whole lifecycle; this is **lite mode**. In **full mode** the agent also loads the detailed file for the current stage from [`stages/`](https://github.com/kienserapio/everysprint/blob/main/stages/README.md) and the relevant [`tracks/`](https://github.com/kienserapio/everysprint/tree/main/tracks).
 
 ## Contents
 
@@ -38,14 +38,14 @@ These apply at every stage, in every tool.
 
 | # | Stage | Command | Produces | Gate |
 |---|---|---|---|---|
-| 1 | [Discovery](stages/01-discovery.md) | `/every:discover` | Research brief, competitor notes, sources | Every claim is sourced; unknowns are listed |
-| 2 | [Requirements Definition](stages/02-requirements-definition.md) | `/every:define` | PRD, user stories, personas, decision log | The user approves scope, non-goals, and success measures |
-| 3 | [Architecture and Systems Engineering](stages/03-architecture-and-systems-engineering.md) | `/every:architect` | Architecture and technical design, data model, API spec, infrastructure plan, ADRs | The user approves the architecture; each significant choice has an ADR |
-| 4 | [Implementation Planning](stages/04-implementation-planning.md) | `/every:plan` | Roadmap, sprint plans, test plan | Every task has acceptance checks and fits one agent |
-| 5 | [Design Engineering](stages/05-design-engineering.md) | `/every:design` | UX spec, design system, component inventory, motion plan | The user approves the design; contrast passes WCAG 2.2 AA |
-| 6 | [Agentic Development](stages/06-agentic-development.md) | `/every:build` | Code, tests, sprint logs, progress ledger | Typecheck, lint, and tests pass; the app runs |
-| 7 | [Independent Verification and Validation](stages/07-independent-verification-and-validation.md) | `/every:verify` | QA report per sprint | Zero open blockers; documents in sync |
-| 8 | [Deployment Engineering and Operations](stages/08-deployment-engineering-and-operations.md) | `/every:ship` | Deploy, operations, and rollback runbooks | Monitoring is live; rollback has been tried once |
+| 1 | [Discovery](https://github.com/kienserapio/everysprint/blob/main/stages/01-discovery.md) | `/every:discover` | Research brief, competitor notes, sources | Every claim is sourced; unknowns are listed |
+| 2 | [Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | `/every:define` | PRD, user stories, personas, decision log | The user approves scope, non-goals, and success measures |
+| 3 | [Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | `/every:architect` | Architecture and technical design, data model, API spec, infrastructure plan, ADRs | The user approves the architecture; each significant choice has an ADR |
+| 4 | [Implementation Planning](https://github.com/kienserapio/everysprint/blob/main/stages/04-implementation-planning.md) | `/every:plan` | Roadmap, sprint plans, test plan | Every task has acceptance checks and fits one agent |
+| 5 | [Design Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/05-design-engineering.md) | `/every:design` | UX spec, design system, component inventory, motion plan | The user approves the design; contrast passes WCAG 2.2 AA |
+| 6 | [Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | `/every:build` | Code, tests, sprint logs, progress ledger | Typecheck, lint, and tests pass; the app runs |
+| 7 | [Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | `/every:verify` | QA report per sprint | Zero open blockers; documents in sync |
+| 8 | [Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | `/every:ship` | Deploy, operations, and rollback runbooks | Monitoring is live; rollback has been tried once |
 | 9 | [Growth Engineering](stages/09-growth-engineering.md) | `/every:grow` | Growth plan, search and AI-answer audits, baseline metrics | Baseline metrics are recorded before any change |
 
 Supporting commands:
@@ -85,7 +85,7 @@ Find out whether the thing is worth building and what already exists.
 - **Do:** scan the market and three to five comparable products; collect evidence about the users and the problem; check technical feasibility, licensing, and data constraints.
 - **Rules:** every claim carries a source; anything not verified is listed as unknown, never stated as fact.
 - **Write:** `docs/01-discovery/research-brief.md`, `competitors.md`, `sources.md`.
-- **Recommended skills:** `research`, `competitor-alternatives`.
+- **Recommended skills:** `research`, `competitors`.
 
 ### 2. Requirements Definition
 
@@ -116,7 +116,7 @@ Break the work into sprints that each show visible progress.
 
 ### 5. Design Engineering
 
-Design before code. This stage is the entry point to the [Design Engineering track](tracks/design-engineering/README.md).
+Design before code. This stage is the entry point to the [Design Engineering track](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/README.md).
 
 - **Do:** run the design interview; collect visual references; define or adopt the design system; choose components and libraries; describe the key screens and the motion plan.
 - **Rules:** use the project's design system if it has one, then the user's personal system if they have one; otherwise create one from the interview. Give artifacts, not adjectives: a screenshot, a sketch, or an exported frame.
@@ -163,8 +163,8 @@ A track is guidance that runs across several stages.
 
 | Track | On when | Adds work in stages | Reference |
 |---|---|---|---|
-| Design Engineering | The project has any interface (default on) | 1, 2, 5, 6, 7 | [`tracks/design-engineering/`](tracks/design-engineering/README.md) |
-| AI Engineering | The product calls a language model (default off) | 2, 3, 6, 7, 8 | [`tracks/ai-engineering/`](tracks/ai-engineering/README.md) |
+| Design Engineering | The project has any interface (default on) | 1, 2, 5, 6, 7 | [`tracks/design-engineering/`](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/README.md) |
+| AI Engineering | The product calls a language model (default off) | 2, 3, 6, 7, 8 | [`tracks/ai-engineering/`](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/README.md) |
 
 ### Design Engineering in brief
 
@@ -263,11 +263,11 @@ docs/
   ai/               ai-spec.md  prompts/  evals/
 ```
 
-- Folder numbers match stage numbers.
+- Folder numbers match stage numbers. One exception: personas from stage 1 user research are written to `02-requirements/personas.md`, where stage 2 refines them.
 - Every folder has a `README.md` that lists its files, their status, and the gate result.
 - `docs/README.md` is the index of every document.
 - Folders are created only when a stage writes to them.
-- Starter files for every document are in [`templates/`](templates/README.md), in the same layout.
+- Starter files for every document are in [`templates/`](https://github.com/kienserapio/everysprint/blob/main/templates/README.md), in the same layout.
 
 ## State
 
@@ -276,7 +276,7 @@ docs/
 ```json
 {
   "kit": "everysprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mode": "full",
   "projectType": "website",
   "tracks": { "design": true, "ai": false },
@@ -287,6 +287,8 @@ docs/
   "lastSyncCommit": null
 }
 ```
+
+`projectType` is one of `website`, `web-app`, `mobile-app`, `ai-product`, or `other`. `mode` is `lite` or `full`. `chatStyle` is `focus` or `standard`.
 
 A gate is `pending`, `passed`, or `waived`. Only the user can waive a gate.
 

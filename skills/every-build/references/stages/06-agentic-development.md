@@ -259,7 +259,7 @@ On for interface tasks. The track adds how interface is built and refined:
 - Run a refinement pass on each finished screen before the pull request: [../tracks/design-engineering/08-refinement.md](../tracks/design-engineering/08-refinement.md).
 - Implement motion from the motion plan, with reduced-motion behavior: [../tracks/design-engineering/motion.md](../tracks/design-engineering/motion.md).
 - Get press, hover, focus, and gesture response right: [../tracks/design-engineering/interaction-feel.md](../tracks/design-engineering/interaction-feel.md).
-- Check library usage notes: [../tracks/design-engineering/libraries.md](../tracks/design-engineering/libraries.md).
+- Check library usage notes: [../tracks/design-engineering/libraries.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/libraries.md).
 
 A builder that needs a token or component the design system lacks reports it. It does not invent one; the design system changes only with the user's approval.
 
@@ -271,11 +271,11 @@ On for tasks that call a model. The track adds how the AI layer is built:
 |---|---|
 | Writing and versioning prompts in `docs/ai/prompts/` | [../tracks/ai-engineering/03-prompt-engineering.md](../tracks/ai-engineering/03-prompt-engineering.md) |
 | Deciding what goes into the model's context | [../tracks/ai-engineering/04-context-engineering.md](../tracks/ai-engineering/04-context-engineering.md) |
-| Building retrieval | [../tracks/ai-engineering/05-retrieval.md](../tracks/ai-engineering/05-retrieval.md) |
-| Defining tools and agent loops | [../tracks/ai-engineering/06-tools-and-agents.md](../tracks/ai-engineering/06-tools-and-agents.md) |
+| Building retrieval | [../tracks/ai-engineering/05-retrieval.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/05-retrieval.md) |
+| Defining tools and agent loops | [../tracks/ai-engineering/06-tools-and-agents.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/06-tools-and-agents.md) |
 | Validating model output against a schema | [../tracks/ai-engineering/07-structured-outputs.md](../tracks/ai-engineering/07-structured-outputs.md) |
-| Running the evaluation set with each prompt change | [../tracks/ai-engineering/08-evals.md](../tracks/ai-engineering/08-evals.md) |
-| Building guardrails and limits with the feature | [../tracks/ai-engineering/09-guardrails.md](../tracks/ai-engineering/09-guardrails.md) |
+| Running the evaluation set with each prompt change | [../tracks/ai-engineering/08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md) |
+| Building guardrails and limits with the feature | [../tracks/ai-engineering/09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md) |
 
 A prompt change without an evaluation run is treated like a code change without tests.
 
@@ -303,4 +303,4 @@ Stage 7 (Independent Verification and Validation) needs:
 - The running app, or the commands to start it, with test accounts and seed data.
 - The synced documents.
 
-The verifier does not receive the builders' reasoning, conversations, or reports. Continue with [07-independent-verification-and-validation.md](07-independent-verification-and-validation.md).
+The verifier does not receive the builders' reasoning, conversations, or reports. Continue with [07-independent-verification-and-validation.md](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md).

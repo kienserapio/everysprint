@@ -30,7 +30,7 @@ If the tool in use cannot start a separate agent, open a new session with no his
 - `docs/02-requirements/personas.md`.
 - `docs/04-planning/sprints/sprint-NN.md`: the scope of this sprint.
 - `docs/07-verification/screenshots/` from step 7.
-- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](interaction-feel.md).
+- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md).
 
 The sprint log is deliberately not an input, except for its list of recorded deviations.
 
@@ -41,7 +41,7 @@ Load if installed. The checklists below are complete without them.
 | Skill | Publisher | What it adds |
 |---|---|---|
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | A broad interface guideline review of UI code |
-| review-animations | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A strict review of motion code |
+| review-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A strict review of motion code |
 | audit-website | [squirrelscan/skills](https://github.com/squirrelscan/skills) | An automated site audit for websites |
 
 ## Procedure

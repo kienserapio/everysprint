@@ -30,8 +30,8 @@ Load these before working if they are installed. Do not wait to be asked. If non
 | Skill | Publisher |
 |---|---|
 | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| `apple-design` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) |
-| `animation-vocabulary` | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) |
+| `apple-design` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `animation-vocabulary` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `shadcn` | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |
 
 ## Interview

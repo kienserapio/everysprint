@@ -30,11 +30,10 @@ Publisher repositories were checked on 2026-12-03.
 | [obra/superpowers](https://github.com/obra/superpowers) | `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `dispatching-parallel-agents`, `using-git-worktrees`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `finishing-a-development-branch` |
 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | `planning-with-files` |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | `shadcn` |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng` |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-ui` |
 | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | `unslop-ui` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `ui-ux-pro-max` |
-| [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | `apple-design`, `animation-vocabulary`, `find-animation-opportunities`, `improve-animations`, `review-animations` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`, `apple-design`, `animation-vocabulary`, `find-animation-opportunities`, `improve-animations`, `review-animations` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `web-design-guidelines`, `vercel-react-best-practices`, `vercel-react-native-skills`, `deploy-to-vercel` |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `supabase-postgres-best-practices` |
 | [neondatabase/agent-skills](https://github.com/neondatabase/agent-skills) | `neon-postgres` |

@@ -13,9 +13,9 @@ This file gives a structure for prompts, the techniques that reliably improve th
 | Stage | Use |
 |---|---|
 | [6 Agentic Development](../../stages/06-agentic-development.md) | Write, version, and review every prompt. |
-| [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | Confirm each prompt change was run against the evals. |
+| [7 Independent Verification and Validation](https://github.com/kienserapio/everysprint/blob/main/stages/07-independent-verification-and-validation.md) | Confirm each prompt change was run against the evals. |
 
-Before writing a prompt, three things must exist: success criteria, a way to test against them, and a first draft. Anthropic's prompt engineering overview lists the same three prerequisites. If the first two are missing, go to [08-evals.md](08-evals.md) first.
+Before writing a prompt, three things must exist: success criteria, a way to test against them, and a first draft. Anthropic's prompt engineering overview lists the same three prerequisites. If the first two are missing, go to [08-evals.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/08-evals.md) first.
 
 Not every failing eval is a prompt problem. Cost and latency are often fixed faster by changing the model. Missing facts are fixed by context or retrieval.
 
@@ -84,7 +84,7 @@ If you do not have enough information, say so and ask for <what>.
 |---|---|
 | System or developer message | Role, standing context, instructions, constraints, format, examples |
 | User message | The request and per-request data |
-| Tool results | Third-party or retrieved content. See [09-guardrails.md](09-guardrails.md) |
+| Tool results | Third-party or retrieved content. See [09-guardrails.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/09-guardrails.md) |
 
 For long inputs, Anthropic's guidance is to place large documents near the top and the question at the end, and to ask the model to pull out relevant quotes before answering.
 
@@ -220,7 +220,7 @@ Rules:
 - Keep tool definitions and their order identical across requests.
 - Confirm hits by reading the cached-token fields in the response usage. A cache that is never hit is a layout bug.
 
-Caching behavior differs by provider. Some apply it automatically, and some need explicit markers. Minimum lengths, lifetimes, and prices vary by model. Read the provider's page. [10-cost-latency-observability.md](10-cost-latency-observability.md) covers the cost side.
+Caching behavior differs by provider. Some apply it automatically, and some need explicit markers. Minimum lengths, lifetimes, and prices vary by model. Read the provider's page. [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md) covers the cost side.
 
 ## Checklist
 

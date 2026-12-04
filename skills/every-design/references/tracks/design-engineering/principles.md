@@ -2,7 +2,7 @@
 
 The rules every interface built with this track must meet. They are independent of any look: they apply whatever the project's colors, typefaces, and style are.
 
-Steps 5 to 9 of the [track](README.md) refer to this file. [Step 9](09-design-verification.md) checks against it.
+Steps 5 to 9 of the [track](README.md) refer to this file. [Step 9](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/09-design-verification.md) checks against it.
 
 ## How to use this file
 
@@ -194,6 +194,6 @@ Checklist:
 ## Related files
 
 - [motion.md](motion.md): when and how things move.
-- [interaction-feel.md](interaction-feel.md): feedback, sound, haptics, restraint.
+- [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md): feedback, sound, haptics, restraint.
 - [libraries.md](libraries.md): components and libraries by need.
 - [05-design-system.md](05-design-system.md): where the project's tokens are defined.

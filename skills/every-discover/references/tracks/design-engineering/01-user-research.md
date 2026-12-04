@@ -55,7 +55,7 @@ Load if installed. The procedure below is complete without them.
    - What gets in the way.
    - What the project should take from it, and what it should avoid.
 
-7. **Note frequency of use.** Record how often each task is performed. Step 8 uses this to decide what may animate; see [motion.md](motion.md).
+7. **Note frequency of use.** Record how often each task is performed. Step 8 uses this to decide what may animate; see [motion.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/motion.md).
 
 8. **List unknowns.** Write down every question the research could not answer. Unknowns are carried into the stage 2 interview.
 

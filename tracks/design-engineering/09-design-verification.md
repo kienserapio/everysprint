@@ -41,7 +41,7 @@ Load if installed. The checklists below are complete without them.
 | Skill | Publisher | What it adds |
 |---|---|---|
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | A broad interface guideline review of UI code |
-| review-animations | [adrianabelarde/design-exploration](https://github.com/adrianabelarde/design-exploration) | A strict review of motion code |
+| review-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A strict review of motion code |
 | audit-website | [squirrelscan/skills](https://github.com/squirrelscan/skills) | An automated site audit for websites |
 
 ## Procedure

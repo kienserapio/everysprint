@@ -85,7 +85,7 @@ Find out whether the thing is worth building and what already exists.
 - **Do:** scan the market and three to five comparable products; collect evidence about the users and the problem; check technical feasibility, licensing, and data constraints.
 - **Rules:** every claim carries a source; anything not verified is listed as unknown, never stated as fact.
 - **Write:** `docs/01-discovery/research-brief.md`, `competitors.md`, `sources.md`.
-- **Recommended skills:** `research`, `competitor-alternatives`.
+- **Recommended skills:** `research`, `competitors`.
 
 ### 2. Requirements Definition
 
@@ -263,7 +263,7 @@ docs/
   ai/               ai-spec.md  prompts/  evals/
 ```
 
-- Folder numbers match stage numbers.
+- Folder numbers match stage numbers. One exception: personas from stage 1 user research are written to `02-requirements/personas.md`, where stage 2 refines them.
 - Every folder has a `README.md` that lists its files, their status, and the gate result.
 - `docs/README.md` is the index of every document.
 - Folders are created only when a stage writes to them.
@@ -276,7 +276,7 @@ docs/
 ```json
 {
   "kit": "everysprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mode": "full",
   "projectType": "website",
   "tracks": { "design": true, "ai": false },
@@ -287,6 +287,8 @@ docs/
   "lastSyncCommit": null
 }
 ```
+
+`projectType` is one of `website`, `web-app`, `mobile-app`, `ai-product`, or `other`. `mode` is `lite` or `full`. `chatStyle` is `focus` or `standard`.
 
 A gate is `pending`, `passed`, or `waived`. Only the user can waive a gate.
 

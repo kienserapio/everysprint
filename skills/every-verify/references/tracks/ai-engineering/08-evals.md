@@ -12,11 +12,11 @@ An eval is a test for a model-backed system: an input, a run, and grading logic 
 
 | Stage | Use |
 |---|---|
-| [2 Requirements Definition](../../stages/02-requirements-definition.md) | Turn interview examples and every "must never" into the first cases. |
-| [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Use evals to choose model tiers. Set the pass bar. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Run on every prompt, schema, tool, or model change. |
+| [2 Requirements Definition](https://github.com/kienserapio/everysprint/blob/main/stages/02-requirements-definition.md) | Turn interview examples and every "must never" into the first cases. |
+| [3 Architecture and Systems Engineering](https://github.com/kienserapio/everysprint/blob/main/stages/03-architecture-and-systems-engineering.md) | Use evals to choose model tiers. Set the pass bar. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Run on every prompt, schema, tool, or model change. |
 | [7 Independent Verification and Validation](../../stages/07-independent-verification-and-validation.md) | The independent verifier runs the full suite and reports against the pass bar. |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Feed production failures back into the set. |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Feed production failures back into the set. |
 
 Evals begin in stage 2. Do not defer them to stage 7: by then the prompts have been tuned with nothing to measure against.
 
@@ -166,7 +166,7 @@ A pass bar is the minimum result a change must meet to ship. Write it in the spe
 | Safety and "must never" | Injection, data leaks, prohibited output | Every case passes, on every trial |
 | Regression | Things that already work | At or near 100%, and no case that passed before may fail |
 | Capability | Things being improved | A target set from the baseline, raised over time |
-| Retrieval | Finding the right passages | A recall-at-k target. See [05-retrieval.md](05-retrieval.md) |
+| Retrieval | Finding the right passages | A recall-at-k target. See [05-retrieval.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/05-retrieval.md) |
 | Cost and latency | Budget compliance | At or under the targets in section 9 of the spec |
 
 How to set the numbers:
@@ -247,7 +247,7 @@ A score is a claim about the system only if the grader is right. Anthropic's gui
 - Review the distribution against real traffic periodically. Usage shifts.
 - Retire cases only with a recorded reason.
 
-Evals sit alongside other signals. They are fast and repeatable, but they only cover what you thought to test. Production monitoring, user feedback, and periodic human review catch the rest. See [10-cost-latency-observability.md](10-cost-latency-observability.md).
+Evals sit alongside other signals. They are fast and repeatable, but they only cover what you thought to test. Production monitoring, user feedback, and periodic human review catch the rest. See [10-cost-latency-observability.md](https://github.com/kienserapio/everysprint/blob/main/tracks/ai-engineering/10-cost-latency-observability.md).
 
 ## Checklist
 

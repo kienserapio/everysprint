@@ -13,8 +13,8 @@ Anthropic describes the aim as finding the smallest set of high-signal tokens th
 | Stage | Use |
 |---|---|
 | [3 Architecture and Systems Engineering](../../stages/03-architecture-and-systems-engineering.md) | Decide what each call site receives, where it comes from, and the size budget. |
-| [6 Agentic Development](../../stages/06-agentic-development.md) | Build context assembly, trimming, compaction, and memory. |
-| [8 Deployment Engineering and Operations](../../stages/08-deployment-engineering-and-operations.md) | Watch context size and its effect on cost and quality. |
+| [6 Agentic Development](https://github.com/kienserapio/everysprint/blob/main/stages/06-agentic-development.md) | Build context assembly, trimming, compaction, and memory. |
+| [8 Deployment Engineering and Operations](https://github.com/kienserapio/everysprint/blob/main/stages/08-deployment-engineering-and-operations.md) | Watch context size and its effect on cost and quality. |
 
 Single-call features need only the budgeting and assembly parts. Multi-turn chat and agents need all of it.
 
