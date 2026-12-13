@@ -1,14 +1,8 @@
 # Design Engineering track
 
-The Design Engineering track is the cross-stage guidance an agent follows whenever a project has an interface. It defines a method, a set of rules, and quality bars. It does not define a look.
+The Design Engineering track defines the method and quality checks an agent follows whenever a project has an interface.
 
 Design is for the user first and the look second. Steps 1 to 3 decide whether the product works for people. Steps 4 to 6 decide how it looks. Steps 7 to 9 build it and prove it.
-
-## What this track is not
-
-The track is look-agnostic. It never prescribes a color, a typeface, or a visual style.
-
-Every visual decision comes from the project's own design system. This track only says what a design system must contain, how it is applied, and how the result is checked.
 
 ## The nine steps
 
@@ -54,15 +48,7 @@ If an interface is added to a project later, turn the track on and run steps 1 t
 
 ## Design system source order
 
-The agent never invents a look when one already exists. It uses the first source in this list that is available.
-
-| Order | Source | What the agent does |
-|---|---|---|
-| 1 | The project's own design system, or a supplied design file such as a Figma file | Read it, extract its tokens, and record them in `docs/05-design/design-system.md`. Fill gaps only, and ask before filling them. |
-| 2 | The user's personal design system, if they have one | Ask where it lives, read it, and adapt only what the project needs. |
-| 3 | Neither exists | Run the interview in [05-design-system.md](05-design-system.md) and create one. |
-
-The source that was used is recorded in `docs/DECISIONS.md`.
+Follow the [design system source order](05-design-system.md#source-order). Project design material and user direction take precedence. Use the [house design system](house-design-system.md) only when the visual direction is open, and record the source in `docs/DECISIONS.md`.
 
 ## Roles
 

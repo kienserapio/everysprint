@@ -24,7 +24,7 @@ CI runs both and fails if generated files are stale.
 - **Readable.** Paragraphs of at most four lines, a blank line between blocks, one idea per bullet.
 - **Original wording.** Do not copy text from other skills, documentation, or articles. Paraphrase and link to the source.
 - **Dated facts.** Anything that can change (limits, prices, model names, CLI flags) carries a source link and the date it was checked.
-- **Look-agnostic.** The kit never prescribes a specific visual style, color palette, or typeface.
+- **Project style comes first.** Keep the bundled house style confined to the fallback for projects without a design source.
 - **Recommended, never required.** Third-party skills are listed as "load if installed". Every stage and track file must work with none of them installed.
 - **No private data.** No personal names other than the maintainer in manifests, no client or company names, no local file paths, no secrets.
 

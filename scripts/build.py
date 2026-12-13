@@ -174,7 +174,7 @@ STAGE_DETAIL = {
         "design": ["README.md", "04-visual-reference.md", "05-design-system.md", "06-component-and-library-selection.md", "principles.md", "motion.md", "libraries.md"],
         "ai": [],
         "steps": [
-            "Find the design system source: the project's own system or design file first, then the user's personal design system if they have one, otherwise create one from the interview. Never invent a look the user did not choose.",
+            "Check project materials, decisions, and user direction first. If none establishes the visual direction, use the bundled house design system as the starting point. Follow the source order in the stage file and confirm the direction in the interview.",
             "Run the design interview from the stage file.",
             "Collect references as artifacts (screenshots, sketches, exported frames) and say what to take from each. Keep a 'never' list.",
             "Write the design system tokens, the component inventory (need, component, source, how it is restyled), the key screens in the UX spec, and the motion plan.",
@@ -440,6 +440,8 @@ def stage_skill(cmd: str, num: int, title: str, stage_file: str, tmpl: str) -> t
     refs = ["WORKFLOW.md", "guides/COMMUNICATION.md", f"stages/{stage_file}", f"templates/{tmpl}/"]
     refs += [DE + f for f in d["design"]]
     refs += [AI + f for f in d["ai"]]
+    if cmd == "design":
+        refs.append(DE + "house-design-system.md")
     if cmd == "architect":
         refs.append("templates/ai/")
     if cmd == "verify":

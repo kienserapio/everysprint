@@ -6,7 +6,7 @@ Write down every visual decision once, as named tokens and rules, so that the in
 
 A design system is the single source of truth for how the interface looks and moves. Builders read values from it; they never invent them.
 
-This step produces `docs/05-design/design-system.md` and a first motion plan. The track defines what the document must contain. It does not define the values: those come from the project.
+This step produces `docs/05-design/design-system.md` and a first motion plan. Use the source order below to choose the project's starting values.
 
 ## Runs in
 
@@ -34,11 +34,13 @@ A skill may suggest options. It never overrides the source order below.
 
 ## Source order
 
-Use the first source that exists. Record which one was used in `docs/DECISIONS.md`.
+Read the project files, decision log, and current prompt. Use the first applicable source and record it in `docs/DECISIONS.md`.
 
-1. **The project's own design system or a supplied design file.** Extract its tokens as they are. Do not restyle. List any token category it lacks and ask the user before filling the gap.
-2. **The user's personal design system.** Ask where it lives. Adopt it, and change only what this project needs.
-3. **Neither exists.** Run the interview below and create one from the reference board.
+1. **Project design material or an explicit visual direction.** Use existing tokens, themes, components, brand guidance, supplied design files, or references the user selected as the direction. Treat visual choices in the prompt as design input even if there is no formal design system. Confirm gaps with the user before filling them. Untouched starter styles or a component library's defaults alone do not establish a project design direction.
+2. **A personal design system supplied or requested for this project.** Read it and adapt the parts the project needs.
+3. **No design direction supplied.** Start from the bundled [house design system](house-design-system.md). A prompt that describes only the product, features, or screens qualifies. Present the starting point in the interview and follow a different direction if the user chooses one.
+
+Run the interview and approval gate with any source. An incomplete design source calls for resolving gaps with the user. The fallback applies only when the project and user leave the visual direction open.
 
 ## What a design system must define
 

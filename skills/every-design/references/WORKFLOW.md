@@ -119,7 +119,7 @@ Break the work into sprints that each show visible progress.
 Design before code. This stage is the entry point to the [Design Engineering track](tracks/design-engineering/README.md).
 
 - **Do:** run the design interview; collect visual references; define or adopt the design system; choose components and libraries; describe the key screens and the motion plan.
-- **Rules:** use the project's design system if it has one, then the user's personal system if they have one; otherwise create one from the interview. Give artifacts, not adjectives: a screenshot, a sketch, or an exported frame.
+- **Rules:** use project tokens, design files, brand guidance, or a visual direction the user has specified. Use a personal system if the user provides one for the project. When none is available, use the [house design system](tracks/design-engineering/house-design-system.md) as the starting point. Record the source in `docs/DECISIONS.md`, use screenshots, sketches, or exported frames in the interview, and get user approval before passing the gate.
 - **Write:** `docs/05-design/ux-spec.md`, `design-system.md`, `component-inventory.md`, `motion-plan.md`, `references/`.
 - **Recommended skills:** `ui-ux-pro-max`, `apple-design`, `shadcn`.
 

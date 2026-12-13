@@ -25,7 +25,7 @@ Thank you for helping improve the kit. Contributions of every size are welcome: 
 - **It works without third-party skills.** Recommended skills add depth; the stage files must stand on their own.
 - **It is sourced.** Claims about tools, models, and limits carry a link and the date checked.
 - **It is original.** Paraphrase and link; do not paste text from other projects.
-- **It stays look-agnostic.** The kit teaches design method, not a particular style.
+- **Project style comes first.** Style-specific defaults belong in the house design fallback.
 - **It is tested where possible.** For adapters, say which tool version you tried it with.
 
 ## Adapters for new tools
