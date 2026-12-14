@@ -6,7 +6,7 @@ Take a working interface and make it specific and responsive: remove what looks 
 
 An interface that passes step 7 works. It may still look like every other generated interface, or feel flat when used.
 
-This step has three paths. Path A removes the generic, machine-generated look. Path B adds interaction feel. Path C stress-tests the result. Run A, B, or both, then always run C. When both run, path A goes first, because there is no value in polishing something that will be removed.
+This step has three paths. Path A removes the generic, machine-generated look. Path B adds interaction feel. Path C stress-tests the result. Run A, B, or both, then always run C on the screens and flows this sprint changed. When both run, path A goes first, because there is no value in polishing something that will be removed.
 
 ## Runs in
 
@@ -106,12 +106,14 @@ Procedure for path B:
 
 The checks, their skills, and ready prompts are in [stress-checks.md](stress-checks.md).
 
+Path C covers the screens and flows in the sprint, and any shared component it touched. It is not a gate on unrelated screens.
+
 Procedure for path C:
 
-1. **Worst-case data.** Feed each data-driven component realistic extremes at 360, 768, and 1280.
-2. **Stable layout.** Load each page slowly with the cache off. Fix the cause of anything that moves.
-3. **Interruptible motion.** Reverse every transition halfway.
-4. **Keyboard only.** Finish every primary task without a pointer.
+1. **Worst-case data.** Feed each data-driven component in scope realistic extremes at 360, 768, and 1280.
+2. **Stable layout.** Load each screen in scope slowly with the cache off, then use it while responses are slow. Fix the cause of anything that moves.
+3. **Interruptible motion.** Reverse each transition in scope halfway.
+4. **Keyboard only.** Finish each flow in scope without a pointer, with test data for anything that sends, pays, or deletes.
 5. **Record the evidence.** Note each failure and its fix in the sprint log.
 
 ## Outputs
@@ -135,10 +137,10 @@ New token values are never invented here. If refinement needs one, propose it an
 - [ ] No keyboard-initiated action animates.
 - [ ] Sound and haptics, if present, are off or quiet by default, have a user control, and are never the only feedback.
 - [ ] Reduced motion is respected, and motion uses transform and opacity only.
-- [ ] Path C: worst-case data breaks no layout at 360, 768, or 1280.
-- [ ] Path C: nothing moves on load that the user did not trigger.
-- [ ] Path C: every transition reverses from its current position.
-- [ ] Path C: every primary task can be finished by keyboard alone.
+- [ ] Path C, for the screens and flows in scope: worst-case data breaks no layout at 360, 768, or 1280.
+- [ ] Path C, in scope: nothing moves on load or after a slow response unless the user expects it.
+- [ ] Path C, in scope: every transition reverses from its current position.
+- [ ] Path C, in scope: every flow can be finished by keyboard alone.
 - [ ] The motion plan matches the code.
 - [ ] Typecheck, lint, and tests still pass.
 

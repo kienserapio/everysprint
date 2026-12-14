@@ -131,6 +131,7 @@ Agents build one sprint at a time.
 - **Rules:** secrets live in `.env` only. Interface work always follows the Design Engineering track.
 - **Write:** code, tests, `docs/06-development/conventions.md`, `sprint-logs/sprint-NN.md`, `progress.md`.
 - **Recommended skills:** `subagent-driven-development`, `using-git-worktrees`, `test-driven-development`; for interfaces `shadcn`, `emil-design-eng`, `better-ui`, `mobile-native`, `break-ui`, `fix-layout-shift`, `interrupt-ui`. The design system wins over any skill.
+- **Interface stress checks:** on the changed screens, test worst-case data, layout that stays still on a slow connection, motion that can be reversed halfway, and keyboard-only use. Use test data for anything that sends, pays, or deletes.
 
 ### 7. Independent Verification and Validation
 
@@ -139,6 +140,7 @@ Someone who did not build it tries to break it. See [Independent verification](#
 - **Do:** verify each sprint against its acceptance checks; test all component states and three screen widths; check accessibility and security; confirm documents are in sync.
 - **Write:** `docs/07-verification/sprint-NN-qa.md` and, for interfaces, `sprint-NN-design-qa.md`.
 - **Recommended skills:** `verification-before-completion`, `code-review`, `web-design-guidelines`, `review-animations`; `break-ui`, `fix-layout-shift`, `interrupt-ui` as report only.
+- **Interface stress checks:** repeat them on the changed screens and report; do not fix.
 
 ### 8. Deployment Engineering and Operations
 

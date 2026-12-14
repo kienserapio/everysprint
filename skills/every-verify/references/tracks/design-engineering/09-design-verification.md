@@ -106,7 +106,7 @@ Checked at 360, 768, and 1280 pixels wide.
 - [ ] No text is cut off or overlaps other content.
 - [ ] The layout holds with worst-case data: long names, unbroken strings, missing fields, zero and many items.
 - [ ] Touch targets are at least 44 by 44 pixels.
-- [ ] Nothing shifts position when content loads, tested on a slow connection with the cache off.
+- [ ] Nothing shifts position when content loads or a slow response arrives after an action, tested on a slow connection with the cache off.
 - [ ] Overlays, tables, and navigation adapt as the UX spec's width notes describe.
 
 ## Checklist 5: WCAG 2.2 AA

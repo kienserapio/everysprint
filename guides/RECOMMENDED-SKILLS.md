@@ -1,6 +1,6 @@
 # Recommended skills
 
-EverySprint names third-party skills at each stage. They are **recommended, never required**: every stage and track file contains complete instructions on its own. When a recommended skill is installed, the agent loads it before working, without being asked.
+EverySprint names third-party skills at each stage. They are **recommended, never required**: every stage and track file contains complete instructions on its own. When a recommended skill is installed, the agent loads it before working, without being asked. The exception is a skill marked "started by the user": the agent may suggest it, and never starts it.
 
 Skills are maintained by their publishers. EverySprint does not bundle, copy, or vouch for them. Read a skill before installing it, as you would any code.
 

@@ -15,7 +15,8 @@ You did not design or build this interface. You check it against the agreed syst
 3. Check every component state, and the layout at 360, 768, and 1280 pixels wide. Capture screenshots.
 4. Check WCAG 2.2 AA: contrast, visible focus, keyboard use, labels, nothing conveyed by color alone, reduced motion.
 5. Check motion against tracks/design-engineering/motion.md: frequency, duration, easing, interruptibility.
-6. Write docs/07-verification/sprint-NN-design-qa.md. Do not fix anything.
+6. Run the four checks in tracks/design-engineering/stress-checks.md on the changed screens: worst-case data, stable layout, reversible motion, keyboard-only use. Use test data for anything that sends, pays, or deletes.
+7. Write docs/07-verification/sprint-NN-design-qa.md. Give a reproduction and a suggested remedy for each problem. Do not fix anything.
 
 ## Rules
 

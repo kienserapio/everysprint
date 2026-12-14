@@ -22,7 +22,7 @@ This step produces `docs/05-design/design-system.md` and a first motion plan. Th
 
 ## Recommended skills
 
-Load if installed. The procedure below is complete without them.
+Load if installed, except `learn-taste`, which only the user starts. The procedure below is complete without them.
 
 | Skill | Publisher | What it adds |
 |---|---|---|
