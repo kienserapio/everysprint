@@ -1,10 +1,10 @@
 # Recommended skills
 
-EverySprint names third-party skills at each stage. They are **recommended, never required**: every stage and track file contains complete instructions on its own. When a recommended skill is installed, the agent loads it before working, without being asked.
+EverySprint names third-party skills at each stage. They are **recommended, never required**: every stage and track file contains complete instructions on its own. When a recommended skill is installed, the agent loads it before working, without being asked. The exception is a skill marked "started by the user": the agent may suggest it, and never starts it.
 
 Skills are maintained by their publishers. EverySprint does not bundle, copy, or vouch for them. Read a skill before installing it, as you would any code.
 
-Publisher repositories were checked on 2026-12-03.
+Publisher repositories were checked on 2026-12-03; emilkowalski/skills again on 2026-12-14.
 
 ## By stage
 
@@ -14,10 +14,10 @@ Publisher repositories were checked on 2026-12-03.
 | 2 Requirements Definition | `brainstorming`, `grilling`, `prototype` |
 | 3 Architecture and Systems Engineering | `domain-modeling`, `codebase-design`, `to-spec`, and the best-practice skill for your database, payments, or monorepo tool |
 | 4 Implementation Planning | `writing-plans`, `to-tickets`, `planning-with-files` |
-| 5 Design Engineering | `ui-ux-pro-max`, `apple-design`, `animation-vocabulary`, `shadcn` |
-| 6 Agentic Development | `subagent-driven-development`, `dispatching-parallel-agents`, `using-git-worktrees`, `test-driven-development`, `executing-plans`; for interfaces `shadcn`, `emil-design-eng`, `better-ui`, `apple-design`, `vercel-react-best-practices`, `vercel-react-native-skills` |
-| 6 Refinement | `unslop-ui`, `find-animation-opportunities`, `improve-animations` |
-| 7 Independent Verification and Validation | `verification-before-completion`, `code-review`, `systematic-debugging`, `web-design-guidelines`, `review-animations`, `audit-website` |
+| 5 Design Engineering | `ui-ux-pro-max`, `apple-design`, `animation-vocabulary`, `shadcn`; `learn-taste` (started by the user) |
+| 6 Agentic Development | `subagent-driven-development`, `dispatching-parallel-agents`, `using-git-worktrees`, `test-driven-development`, `executing-plans`; for interfaces `shadcn`, `emil-design-eng`, `better-ui`, `apple-design`, `mobile-native`, `vercel-react-best-practices`, `vercel-react-native-skills` |
+| 6 Refinement | `unslop-ui`, `find-animation-opportunities`, `improve-animations`, `break-ui`, `fix-layout-shift`, `interrupt-ui` |
+| 7 Independent Verification and Validation | `verification-before-completion`, `code-review`, `systematic-debugging`, `web-design-guidelines`, `review-animations`, `audit-website`; `break-ui`, `fix-layout-shift`, `interrupt-ui` as report only |
 | 8 Deployment Engineering and Operations | `deploy-to-vercel` (for that host), `expo-dev-client` (for mobile), `finishing-a-development-branch` |
 | 9 Growth Engineering | `seo-audit`, `ai-seo`, `schema`, `site-architecture`, `programmatic-seo`, `aso`, `analytics`, `ab-testing`, `cro`, `signup`, `onboarding`, `launch`, `content-strategy`, `copywriting` |
 | AI Engineering track | `prompt-engineering` |
@@ -33,7 +33,7 @@ Publisher repositories were checked on 2026-12-03.
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-ui` |
 | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | `unslop-ui` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `ui-ux-pro-max` |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`, `apple-design`, `animation-vocabulary`, `find-animation-opportunities`, `improve-animations`, `review-animations` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`, `apple-design`, `animation-vocabulary`, `find-animation-opportunities`, `improve-animations`, `review-animations`, `break-ui`, `fix-layout-shift`, `interrupt-ui`, `mobile-native`, `learn-taste` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `web-design-guidelines`, `vercel-react-best-practices`, `vercel-react-native-skills`, `deploy-to-vercel` |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `supabase-postgres-best-practices` |
 | [neondatabase/agent-skills](https://github.com/neondatabase/agent-skills) | `neon-postgres` |

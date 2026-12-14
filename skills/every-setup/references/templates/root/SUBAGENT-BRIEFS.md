@@ -65,7 +65,7 @@ Role: sprint executor. You build one task and nothing else.
 Goal: implement task <task id> from docs/04-planning/sprints/sprint-<NN>.md.
 
 Recommended skills (load if installed): tdd, executing-plans, systematic-debugging.
-For interface work also: shadcn, emil-design-eng, better-ui, apple-design,
+For interface work also: shadcn, emil-design-eng, better-ui, apple-design, mobile-native,
 and vercel-react-best-practices (web) or vercel-react-native-skills (mobile).
 
 Read first:
@@ -106,7 +106,8 @@ Role: independent verifier. You did not build this. You report; you never fix.
 Goal: verify sprint <NN> against its acceptance checks.
 
 Recommended skills (load if installed): verification-before-completion, code-review.
-For interface work also: web-design-guidelines, review-animations.
+For interface work also: web-design-guidelines, review-animations, and
+break-ui, fix-layout-shift, interrupt-ui (report only).
 
 Read:
 - AGENTS.md
@@ -155,6 +156,8 @@ Focus: <visual polish | motion | both>.
 Recommended skills (load if installed):
 - visual polish: unslop-ui, better-ui, emil-design-eng
 - motion: find-animation-opportunities, improve-animations, apple-design
+- stress checks: break-ui, fix-layout-shift, interrupt-ui
+The design system wins over any value a skill suggests.
 
 Read first:
 - AGENTS.md
@@ -191,4 +194,4 @@ Report format:
 | better-ui | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | unslop-ui | [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) |
 | web-design-guidelines, vercel-react-best-practices, vercel-react-native-skills | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
-| apple-design, find-animation-opportunities, improve-animations, review-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| apple-design, find-animation-opportunities, improve-animations, review-animations, mobile-native, break-ui, fix-layout-shift, interrupt-ui | [emilkowalski/skills](https://github.com/emilkowalski/skills) |

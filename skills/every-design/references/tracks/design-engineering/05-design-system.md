@@ -22,13 +22,14 @@ This step produces `docs/05-design/design-system.md` and a first motion plan. Th
 
 ## Recommended skills
 
-Load if installed. The procedure below is complete without them.
+Load if installed, except `learn-taste`, which only the user starts. The procedure below is complete without them.
 
 | Skill | Publisher | What it adds |
 |---|---|---|
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Catalogs of palettes, type pairings, and patterns to choose from |
 | apple-design | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Foundations for depth, typography, and motion |
 | emil-design-eng | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Guidance for motion tokens and component polish |
+| learn-taste | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Proposes rules from the user's repeated corrections; the user starts it and approves each rule |
 
 A skill may suggest options. It never overrides the source order below.
 

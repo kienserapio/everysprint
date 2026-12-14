@@ -2,6 +2,18 @@
 
 All notable changes to EverySprint are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `tracks/design-engineering/stress-checks.md`: worst-case data, stable layout, interruptible motion, and keyboard-only checks, with nine prompts.
+- Path C in the Refinement step, and matching items in Design Verification.
+- Five recommended skills from emilkowalski/skills: `break-ui`, `fix-layout-shift`, `interrupt-ui`, `mobile-native`, `learn-taste`.
+
+### Changed
+
+- The Design Engineering track states that the chosen design system wins over every recommended skill and prompt.
+
 ## [1.0.1] - 2026-12-04
 
 ### Fixed

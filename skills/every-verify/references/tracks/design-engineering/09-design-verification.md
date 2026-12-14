@@ -30,7 +30,7 @@ If the tool in use cannot start a separate agent, open a new session with no his
 - `docs/02-requirements/personas.md`.
 - `docs/04-planning/sprints/sprint-NN.md`: the scope of this sprint.
 - `docs/07-verification/screenshots/` from step 7.
-- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md).
+- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](https://github.com/kienserapio/everysprint/blob/main/tracks/design-engineering/interaction-feel.md), [stress-checks.md](stress-checks.md).
 
 The sprint log is deliberately not an input, except for its list of recorded deviations.
 
@@ -42,7 +42,12 @@ Load if installed. The checklists below are complete without them.
 |---|---|---|
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | A broad interface guideline review of UI code |
 | review-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A strict review of motion code |
+| break-ui | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Worst-case data for checklists 3 and 4 |
+| fix-layout-shift | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Measured layout shifts for checklist 4 |
+| interrupt-ui | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Interruption tests for checklist 6 |
 | audit-website | [squirrelscan/skills](https://github.com/squirrelscan/skills) | An automated site audit for websites |
+
+Some of these skills also fix what they find. The reviewer uses them to report only.
 
 ## Procedure
 
@@ -99,8 +104,9 @@ Checked at 360, 768, and 1280 pixels wide.
 
 - [ ] No horizontal scrolling of the page at any width.
 - [ ] No text is cut off or overlaps other content.
+- [ ] The layout holds with worst-case data: long names, unbroken strings, missing fields, zero and many items.
 - [ ] Touch targets are at least 44 by 44 pixels.
-- [ ] Nothing shifts position when content loads.
+- [ ] Nothing shifts position when content loads or a slow response arrives after an action, tested on a slow connection with the cache off.
 - [ ] Overlays, tables, and navigation adapt as the UX spec's width notes describe.
 
 ## Checklist 5: WCAG 2.2 AA

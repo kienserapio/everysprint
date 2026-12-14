@@ -63,6 +63,8 @@ Recommended skills (load if installed). The procedure below is complete without 
 | `tdd` | [mattpocock/skills](https://github.com/mattpocock/skills) | A test-first loop |
 | `shadcn` | [shadcn/ui](https://github.com/shadcn-ui/ui) | Component usage when that foundation is chosen |
 | `emil-design-eng` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Interface polish and animation judgment |
+| `mobile-native` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Phone behavior for web interfaces |
+| `break-ui`, `fix-layout-shift`, `interrupt-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Stress checks for data, loading, and motion |
 | `better-ui` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Detail-level interface refinements |
 | `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React performance and structure guidance (web) |
 | `vercel-react-native-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React Native guidance (mobile) |

@@ -30,13 +30,14 @@ Stages 3, 4, 8, and 9 have no track step. They still honor the outputs: the arch
 
 ## Reference files
 
-These four files hold the rules that the step files point to. Steps 5 to 9 depend on them.
+These five files hold the rules that the step files point to. Steps 5 to 9 depend on them.
 
 | File | Contents |
 |---|---|
 | [principles.md](principles.md) | Hierarchy, spacing, words, layout, states, responsiveness, accessibility, indicators, visualization, content |
 | [motion.md](motion.md) | When to animate, duration ranges, easing, physicality, springs, performance, reduced motion |
 | [interaction-feel.md](interaction-feel.md) | Feedback on hover, press, and success; sound and haptics; thresholds and restraint |
+| [stress-checks.md](stress-checks.md) | Worst-case data, stable layout, interruptible motion, keyboard-only use; prompts for each |
 | [libraries.md](libraries.md) | A neutral catalog of component, motion, and icon libraries by need |
 
 ## How the track switches on
@@ -63,6 +64,8 @@ The agent never invents a look when one already exists. It uses the first source
 | 3 | Neither exists | Run the interview in [05-design-system.md](05-design-system.md) and create one. |
 
 The source that was used is recorded in `docs/DECISIONS.md`.
+
+The chosen design system also wins over every recommended skill and prompt. A skill may find a problem; the design system decides how the fix looks.
 
 ## Roles
 

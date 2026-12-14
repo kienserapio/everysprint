@@ -58,6 +58,11 @@ PUBLISHERS = {
     "find-animation-opportunities": "emilkowalski/skills",
     "improve-animations": "emilkowalski/skills",
     "review-animations": "emilkowalski/skills",
+    "break-ui": "emilkowalski/skills",
+    "fix-layout-shift": "emilkowalski/skills",
+    "interrupt-ui": "emilkowalski/skills",
+    "mobile-native": "emilkowalski/skills",
+    "learn-taste": "emilkowalski/skills",
     "supabase-postgres-best-practices": "supabase/agent-skills",
     "neon-postgres": "neondatabase/agent-skills",
     "stripe-best-practices": "stripe/ai",
@@ -187,8 +192,8 @@ STAGE_DETAIL = {
     "build": {
         "summary": "build the current sprint with agents, one task per agent",
         "when": "the user asks to build, implement, or develop a sprint, a feature, or a task from the plan",
-        "skills": ["subagent-driven-development", "dispatching-parallel-agents", "using-git-worktrees", "test-driven-development", "executing-plans", "shadcn", "emil-design-eng", "better-ui", "apple-design", "vercel-react-best-practices", "vercel-react-native-skills"],
-        "design": ["07-interface-development.md", "08-refinement.md", "principles.md", "motion.md", "interaction-feel.md"],
+        "skills": ["subagent-driven-development", "dispatching-parallel-agents", "using-git-worktrees", "test-driven-development", "executing-plans", "shadcn", "emil-design-eng", "better-ui", "apple-design", "mobile-native", "break-ui", "fix-layout-shift", "interrupt-ui", "vercel-react-best-practices", "vercel-react-native-skills"],
+        "design": ["07-interface-development.md", "08-refinement.md", "principles.md", "motion.md", "interaction-feel.md", "stress-checks.md"],
         "ai": ["03-prompt-engineering.md", "07-structured-outputs.md", "04-context-engineering.md"],
         "steps": [
             "Open the current sprint file. Confirm the tasks, their acceptance checks, and which can run in parallel.",
@@ -205,8 +210,8 @@ STAGE_DETAIL = {
     "verify": {
         "summary": "have an independent reviewer try to break the sprint",
         "when": "a sprint or task is built and needs review, QA, verification, or acceptance testing",
-        "skills": ["verification-before-completion", "code-review", "systematic-debugging", "web-design-guidelines", "review-animations", "audit-website"],
-        "design": ["09-design-verification.md", "principles.md", "motion.md"],
+        "skills": ["verification-before-completion", "code-review", "systematic-debugging", "web-design-guidelines", "review-animations", "break-ui", "fix-layout-shift", "interrupt-ui", "audit-website"],
+        "design": ["09-design-verification.md", "principles.md", "motion.md", "stress-checks.md"],
         "ai": ["08-evals.md", "09-guardrails.md"],
         "steps": [
             "Start a separate verifier: a subagent with fresh context, ideally a different model family from the builder. In a tool without subagents, use a new session.",

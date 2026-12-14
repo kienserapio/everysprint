@@ -21,7 +21,7 @@ Paths that start with `references/` are inside this skill's own folder, next to 
 - `references/stages/06-agentic-development.md`: the full procedure. **Follow it; this skill is a summary.**
 - `references/WORKFLOW.md`: the core rules.
 - `references/templates/06-development/`: starting points for every output. Copy, then fill in completely.
-- If the Design Engineering track is on: `references/tracks/design-engineering/07-interface-development.md`, `references/tracks/design-engineering/08-refinement.md`, `references/tracks/design-engineering/principles.md`, `references/tracks/design-engineering/motion.md`, `references/tracks/design-engineering/interaction-feel.md`.
+- If the Design Engineering track is on: `references/tracks/design-engineering/07-interface-development.md`, `references/tracks/design-engineering/08-refinement.md`, `references/tracks/design-engineering/principles.md`, `references/tracks/design-engineering/motion.md`, `references/tracks/design-engineering/interaction-feel.md`, `references/tracks/design-engineering/stress-checks.md`.
 - If the AI Engineering track is on: `references/tracks/ai-engineering/03-prompt-engineering.md`, `references/tracks/ai-engineering/07-structured-outputs.md`, `references/tracks/ai-engineering/04-context-engineering.md`.
 
 ## Recommended skills
@@ -39,6 +39,10 @@ Load these before working if they are installed. Do not wait to be asked. If non
 | `emil-design-eng` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `better-ui` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | `apple-design` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `mobile-native` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `break-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `fix-layout-shift` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `interrupt-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `vercel-react-native-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
