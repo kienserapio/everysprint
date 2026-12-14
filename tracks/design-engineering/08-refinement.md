@@ -113,7 +113,7 @@ Procedure for path C:
 1. **Worst-case data.** Feed each data-driven component in scope realistic extremes at 360, 768, and 1280.
 2. **Stable layout.** Load each screen in scope slowly with the cache off, then use it while responses are slow. Fix the cause of anything that moves.
 3. **Interruptible motion.** Reverse each transition in scope halfway.
-4. **Keyboard only.** Finish each flow in scope without a pointer, with test data for anything that sends, pays, or deletes.
+4. **Keyboard only.** Finish each flow in scope without a pointer. Use an isolated environment or mocked effects for anything that sends, pays, invites, or deletes, and record what cannot be tested safely as not checked.
 5. **Record the evidence.** Note each failure and its fix in the sprint log.
 
 ## Outputs

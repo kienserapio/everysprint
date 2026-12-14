@@ -6,7 +6,7 @@ All notable changes to EverySprint are recorded here. The format follows [Keep a
 
 ### Added
 
-- `tracks/design-engineering/stress-checks.md`: worst-case data, stable layout, interruptible motion, and keyboard-only checks, with eight prompts.
+- `tracks/design-engineering/stress-checks.md`: worst-case data, stable layout, interruptible motion, and keyboard-only checks, with nine prompts.
 - Path C in the Refinement step, and matching items in Design Verification.
 - Five recommended skills from emilkowalski/skills: `break-ui`, `fix-layout-shift`, `interrupt-ui`, `mobile-native`, `learn-taste`.
 
