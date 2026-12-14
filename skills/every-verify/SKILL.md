@@ -21,7 +21,7 @@ Paths that start with `references/` are inside this skill's own folder, next to 
 - `references/stages/07-independent-verification-and-validation.md`: the full procedure. **Follow it; this skill is a summary.**
 - `references/WORKFLOW.md`: the core rules.
 - `references/templates/07-verification/`: starting points for every output. Copy, then fill in completely.
-- If the Design Engineering track is on: `references/tracks/design-engineering/09-design-verification.md`, `references/tracks/design-engineering/principles.md`, `references/tracks/design-engineering/motion.md`.
+- If the Design Engineering track is on: `references/tracks/design-engineering/09-design-verification.md`, `references/tracks/design-engineering/principles.md`, `references/tracks/design-engineering/motion.md`, `references/tracks/design-engineering/stress-checks.md`.
 - If the AI Engineering track is on: `references/tracks/ai-engineering/08-evals.md`, `references/tracks/ai-engineering/09-guardrails.md`.
 
 ## Recommended skills
@@ -35,6 +35,9 @@ Load these before working if they are installed. Do not wait to be asked. If non
 | `systematic-debugging` | [obra/superpowers](https://github.com/obra/superpowers) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `review-animations` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `break-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `fix-layout-shift` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| `interrupt-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | `audit-website` | [squirrelscan/skills](https://github.com/squirrelscan/skills) |
 
 ## Steps

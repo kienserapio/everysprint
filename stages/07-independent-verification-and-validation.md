@@ -68,6 +68,7 @@ Recommended skills (load if installed). The procedure below is complete without 
 | `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) | A code review routine |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | An interface guidelines checklist |
 | `review-animations` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | A review routine for motion code |
+| `break-ui`, `fix-layout-shift`, `interrupt-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Stress checks for data, loading, and motion (report only) |
 | `audit-website` | [squirrelscan/skills](https://github.com/squirrelscan/skills) | A site audit for technical and content issues |
 
 ## Procedure

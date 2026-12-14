@@ -1,12 +1,12 @@
 # Step 8: Refinement
 
-Take a working interface and make it specific and responsive: remove what looks generic, then add feedback where it helps.
+Take a working interface and make it specific and responsive: remove what looks generic, add feedback where it helps, then prove it holds up.
 
 ## Purpose
 
 An interface that passes step 7 works. It may still look like every other generated interface, or feel flat when used.
 
-This step has two paths. Path A removes the generic, machine-generated look. Path B adds interaction feel. Run one, or both. When both run, path A goes first, because there is no value in polishing something that will be removed.
+This step has three paths. Path A removes the generic, machine-generated look. Path B adds interaction feel. Path C stress-tests the result. Run A, B, or both, then always run C. When both run, path A goes first, because there is no value in polishing something that will be removed.
 
 ## Runs in
 
@@ -18,7 +18,7 @@ This step has two paths. Path A removes the generic, machine-generated look. Pat
 - `docs/05-design/design-system.md` and `docs/05-design/motion-plan.md`.
 - `docs/05-design/references/`, including the "never" list.
 - `docs/02-requirements/personas.md`, for frequency of use.
-- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](interaction-feel.md).
+- [principles.md](principles.md), [motion.md](motion.md), [interaction-feel.md](interaction-feel.md), [stress-checks.md](stress-checks.md).
 
 ## Recommended skills
 
@@ -33,6 +33,11 @@ Load if installed. The procedure below is complete without them.
 | improve-animations | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Improves existing motion |
 | apple-design | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Springs, gestures, and interruptible transitions |
 | emil-design-eng | [emilkowalski/skills](https://github.com/emilkowalski/skills) | B | Animation decisions and component polish |
+| break-ui | [emilkowalski/skills](https://github.com/emilkowalski/skills) | C | Worst-case data for each component |
+| fix-layout-shift | [emilkowalski/skills](https://github.com/emilkowalski/skills) | C | Finds what moves on load and why |
+| interrupt-ui | [emilkowalski/skills](https://github.com/emilkowalski/skills) | C | Tests each animation halfway |
+
+The design system wins over any value a skill suggests.
 
 ## Choosing a path
 
@@ -97,6 +102,18 @@ Procedure for path B:
 
 10. **Update the motion plan.** Every animation added or removed is reflected in `docs/05-design/motion-plan.md`.
 
+## Path C: stress-test the result
+
+The checks, their skills, and ready prompts are in [stress-checks.md](stress-checks.md).
+
+Procedure for path C:
+
+1. **Worst-case data.** Feed each data-driven component realistic extremes at 360, 768, and 1280.
+2. **Stable layout.** Load each page slowly with the cache off. Fix the cause of anything that moves.
+3. **Interruptible motion.** Reverse every transition halfway.
+4. **Keyboard only.** Finish every primary task without a pointer.
+5. **Record the evidence.** Note each failure and its fix in the sprint log.
+
 ## Outputs
 
 | File path in project | Contents |
@@ -118,6 +135,10 @@ New token values are never invented here. If refinement needs one, propose it an
 - [ ] No keyboard-initiated action animates.
 - [ ] Sound and haptics, if present, are off or quiet by default, have a user control, and are never the only feedback.
 - [ ] Reduced motion is respected, and motion uses transform and opacity only.
+- [ ] Path C: worst-case data breaks no layout at 360, 768, or 1280.
+- [ ] Path C: nothing moves on load that the user did not trigger.
+- [ ] Path C: every transition reverses from its current position.
+- [ ] Path C: every primary task can be finished by keyboard alone.
 - [ ] The motion plan matches the code.
 - [ ] Typecheck, lint, and tests still pass.
 
@@ -129,6 +150,8 @@ New token values are never invented here. If refinement needs one, propose it an
 | Frequent actions animate | A list row, tab switch, or command used all day has a transition | Remove the animation |
 | Motion without purpose | An effect cannot be tied to an action or a change of state | Remove it |
 | Path B before path A | Polished elements later deleted | Run A first |
+| A skill overrode the design system | A duration, size, or font feature changed with no approval | Restore the token; propose the change |
+| Tested with tidy data only | Every name and list in the screenshots is short | Run path C with worst-case data |
 | New values outside the tokens | Durations or shadows not in the design system | Use a token or propose one |
 | Sound as the only signal | Muting hides that an action succeeded | Add visible feedback |
 | The motion plan is stale | The code has animations the plan does not list | Update the plan |

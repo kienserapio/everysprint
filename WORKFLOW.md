@@ -130,7 +130,7 @@ Agents build one sprint at a time.
 - **Do:** give each building agent its own branch and worktree; write tests with the feature; keep pull requests small; update the progress ledger after every task; build search foundations here (metadata, structured data, sitemap, analytics events).
 - **Rules:** secrets live in `.env` only. Interface work always follows the Design Engineering track.
 - **Write:** code, tests, `docs/06-development/conventions.md`, `sprint-logs/sprint-NN.md`, `progress.md`.
-- **Recommended skills:** `subagent-driven-development`, `using-git-worktrees`, `test-driven-development`; for interfaces `shadcn`, `emil-design-eng`, `better-ui`.
+- **Recommended skills:** `subagent-driven-development`, `using-git-worktrees`, `test-driven-development`; for interfaces `shadcn`, `emil-design-eng`, `better-ui`, `mobile-native`, `break-ui`, `fix-layout-shift`, `interrupt-ui`. The design system wins over any skill.
 
 ### 7. Independent Verification and Validation
 
@@ -138,7 +138,7 @@ Someone who did not build it tries to break it. See [Independent verification](#
 
 - **Do:** verify each sprint against its acceptance checks; test all component states and three screen widths; check accessibility and security; confirm documents are in sync.
 - **Write:** `docs/07-verification/sprint-NN-qa.md` and, for interfaces, `sprint-NN-design-qa.md`.
-- **Recommended skills:** `verification-before-completion`, `code-review`, `web-design-guidelines`, `review-animations`.
+- **Recommended skills:** `verification-before-completion`, `code-review`, `web-design-guidelines`, `review-animations`; `break-ui`, `fix-layout-shift`, `interrupt-ui` as report only.
 
 ### 8. Deployment Engineering and Operations
 

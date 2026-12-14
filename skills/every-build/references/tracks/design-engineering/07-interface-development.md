@@ -32,6 +32,7 @@ Load if installed. The procedure below is complete without them.
 | emil-design-eng | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Component polish and animation decisions |
 | better-ui | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Detail work: nested radius, optical alignment, hit areas |
 | apple-design | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Gesture, spring, and depth foundations |
+| mobile-native | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Phone behavior for web interfaces: taps, viewport height, safe areas |
 | vercel-react-best-practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React and Next.js performance patterns |
 | vercel-react-native-skills | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React Native and Expo patterns |
 
