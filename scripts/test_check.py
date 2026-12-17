@@ -1,6 +1,5 @@
 """Tests for the front matter checks in check.py. Run: python3 scripts/test_check.py"""
 
-import json
 import unittest
 
 from check import parse_front_matter
@@ -19,6 +18,8 @@ class FrontMatter(unittest.TestCase):
             ("No changes", "No changes"),
             ('"Stage 1: \\"find\\" it # now"', 'Stage 1: "find" it # now'),
             ('"false"', "false"),
+            ("Caf\u00e9 \u00a0 \U0001F469\u200d\U0001F4BB", "Caf\u00e9 \u00a0 \U0001F469\u200d\U0001F4BB"),
+            ('"Ready: \U0001F44D"', "Ready: \U0001F44D"),
         ]:
             with self.subTest(raw=raw):
                 self.assertEqual(parse(f"description: {raw}"), ({"description": want}, []))
@@ -27,7 +28,7 @@ class FrontMatter(unittest.TestCase):
         for raw in [
             "false", "null", "Yes", "off", "~", "123", "1.5", "2026-12-17", ".inf",
             "Stage 1: find it", "Stage 1:\tfind it", "Ends with:", "Uses # signs", "Uses\t# signs",
-            "false\t", "a\tb", "a\x00b", '"a\\u0000b"', '"a\\ud800b"',
+            "false\t", "a\tb", "a\x00b", '"a\\u0000b"', '"a\\ud800b"', '"a\\ud83d\\udc4d"', '"a\\nb"',
             "[a, b]", "- item", "@name", "'single'", '"open', '"a" b', '""', "",
         ]:
             with self.subTest(raw=raw):
@@ -43,7 +44,7 @@ class FrontMatter(unittest.TestCase):
 
     def test_returns_decoded_text_for_length_checks(self) -> None:
         text = "é" * 1024
-        self.assertEqual(len(parse("description: " + json.dumps(text))[0]["description"]), 1024)
+        self.assertEqual(len(parse(f'description: "{text}"')[0]["description"]), 1024)
 
 
 if __name__ == "__main__":

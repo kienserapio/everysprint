@@ -64,23 +64,23 @@ def check_manifests() -> None:
         err(f"manifest versions differ: {versions}")
 
 
+UNSAFE_CHARS = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029\ud800-\udfff\ufeff\ufffe\uffff]")
+QUOTED = re.compile(r'"((?:[^"\\]|\\["\\])*)"')
 NOT_STRINGS = {"null", "true", "false", "yes", "no", "on", "off", "y", "n"}
 
 
 def front_matter_value(raw: str) -> tuple[str, str | None]:
     """Decode one value. Returns the text and, if the value is not allowed, the reason."""
+    if UNSAFE_CHARS.search(raw):
+        return raw, "contains a tab, control, or invalid character"
     if raw.startswith('"'):
-        try:
-            value = json.loads(raw)  # a JSON string is also a valid double-quoted YAML string
-        except json.JSONDecodeError:
-            return "", "has broken double quotes"
-        if not value.isprintable():
-            return value, "contains a control or invalid character"
+        m = QUOTED.fullmatch(raw)
+        if not m:
+            return "", 'has broken double quotes or an escape other than \\" and \\\\'
+        value = re.sub(r"\\(.)", r"\1", m.group(1))
         return value, None if value.strip() else "is empty"
     if not raw:
         return "", "is empty"
-    if not raw.isprintable():
-        return raw, "contains a tab, control, or invalid character"
     if not raw[0].isalpha() or raw.lower() in NOT_STRINGS:
         return raw, "is not plain text for a YAML parser; put it in double quotes"
     if re.search(r":(\s|$)|\s#", raw):
@@ -91,8 +91,8 @@ def front_matter_value(raw: str) -> tuple[str, str | None]:
 def parse_front_matter(text: str) -> tuple[dict[str, str], list[str]]:
     """Read front matter as a small, strict subset of YAML, and list what breaks it.
 
-    Allowed: one `key: value` per line, each key once. A value is a double-quoted JSON
-    string, or plain text that every YAML parser reads as the same string.
+    Allowed: one `key: value` per line, each key once. A value is plain text that every
+    YAML parser reads as the same string, or double-quoted text with only \\" and \\\\ escapes.
     """
     m = re.match(r"---\n(.*?)\n---(?:\n|$)", text, flags=re.S)
     if not m:
