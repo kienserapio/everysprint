@@ -1,6 +1,6 @@
 ---
 name: every-amend
-description: Records a requested change before it is built: logs the decision, finds every EverySprint document it affects, updates them, and adds the work to a sprint. Use when the user asks for a change, revision, new feature, or scope change after planning has started.
+description: "Records a requested change before it is built: logs the decision, finds every EverySprint document it affects, updates them, and adds the work to a sprint. Use when the user asks for a change, revision, new feature, or scope change after planning has started."
 ---
 
 # EverySprint: Amend before a change

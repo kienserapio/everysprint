@@ -1,6 +1,6 @@
 ---
-description: EverySprint: Sync documents with the build
-argument-hint: [since commit or sprint]
+description: "EverySprint: Sync documents with the build"
+argument-hint: "[since commit or sprint]"
 ---
 
 Load the `every-sync` skill from the EverySprint plugin (listed as `every:every-sync`) with the Skill tool and follow it exactly.

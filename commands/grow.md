@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 9: Growth Engineering
-argument-hint: [notes]
+description: "EverySprint stage 9: Growth Engineering"
+argument-hint: "[notes]"
 ---
 
 Load the `every-grow` skill from the EverySprint plugin (listed as `every:every-grow`) with the Skill tool and follow it exactly.

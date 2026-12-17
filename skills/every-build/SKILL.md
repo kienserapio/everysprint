@@ -1,6 +1,6 @@
 ---
 name: every-build
-description: EverySprint stage 6 of 9, Agentic Development: build the current sprint with agents, one task per agent. Use when the user asks to build, implement, or develop a sprint, a feature, or a task from the plan.
+description: "EverySprint stage 6 of 9, Agentic Development: build the current sprint with agents, one task per agent. Use when the user asks to build, implement, or develop a sprint, a feature, or a task from the plan."
 ---
 
 # EverySprint stage 6: Agentic Development

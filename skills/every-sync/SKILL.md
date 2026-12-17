@@ -1,6 +1,6 @@
 ---
 name: every-sync
-description: After iteration or revisions, compares what was actually built with the EverySprint documents and reconciles them so the PRD, technical design, data model, API spec, and design docs match the code. Use after a sprint, after revisions, or when docs may be out of date.
+description: "After iteration or revisions, compares what was actually built with the EverySprint documents and reconciles them so the PRD, technical design, data model, API spec, and design docs match the code. Use after a sprint, after revisions, or when docs may be out of date."
 ---
 
 # EverySprint: Sync documents with the build
