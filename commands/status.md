@@ -1,5 +1,5 @@
 ---
-description: EverySprint: Show project status
+description: "EverySprint: Show project status"
 ---
 
 Load the `every-status` skill from the EverySprint plugin (listed as `every:every-status`) with the Skill tool and follow it exactly.

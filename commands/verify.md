@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 7: Independent Verification and Validation
-argument-hint: [notes]
+description: "EverySprint stage 7: Independent Verification and Validation"
+argument-hint: "[notes]"
 ---
 
 Load the `every-verify` skill from the EverySprint plugin (listed as `every:every-verify`) with the Skill tool and follow it exactly.

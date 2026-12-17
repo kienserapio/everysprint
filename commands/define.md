@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 2: Requirements Definition
-argument-hint: [notes]
+description: "EverySprint stage 2: Requirements Definition"
+argument-hint: "[notes]"
 ---
 
 Load the `every-define` skill from the EverySprint plugin (listed as `every:every-define`) with the Skill tool and follow it exactly.

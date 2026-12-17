@@ -1,6 +1,6 @@
 ---
 name: every-setup
-description: One-time EverySprint project setup: chooses lite or full mode, the project type, the Design and AI Engineering tracks, and the chat style, then creates .everysprint/state.json, AGENTS.md, and the docs index. Use when starting EverySprint in a new or existing project.
+description: "One-time EverySprint project setup: chooses lite or full mode, the project type, the Design and AI Engineering tracks, and the chat style, then creates .everysprint/state.json, AGENTS.md, and the docs index. Use when starting EverySprint in a new or existing project."
 ---
 
 # EverySprint: Set up a project

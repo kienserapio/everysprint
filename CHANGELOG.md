@@ -14,6 +14,13 @@ All notable changes to EverySprint are recorded here. The format follows [Keep a
 
 - The Design Engineering track states that the chosen design system wins over every recommended skill and prompt.
 
+## [Unreleased]
+
+### Fixed
+
+- Skill and command headers are now valid for strict YAML parsers. Descriptions with a colon are quoted, so tools that skipped 13 of the 15 skills can read them all.
+- `scripts/check.py` fails when a front matter value would be rejected or misread by a strict YAML parser.
+
 ## [1.0.1] - 2026-12-04
 
 ### Fixed

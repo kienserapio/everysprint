@@ -1,6 +1,6 @@
 ---
-description: EverySprint: Run the full workflow
-argument-hint: [idea or project to start]
+description: "EverySprint: Run the full workflow"
+argument-hint: "[idea or project to start]"
 ---
 
 Load the `every-run` skill from the EverySprint plugin (listed as `every:every-run`) with the Skill tool and follow it exactly.

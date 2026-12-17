@@ -15,6 +15,7 @@ Standard library only. No network access.
 from __future__ import annotations
 
 import filecmp
+import json
 import re
 import shutil
 import sys
@@ -432,6 +433,11 @@ COMMON_RULES = """## Rules
 """
 
 
+def yaml_string(text: str) -> str:
+    """Quote a front matter value. A JSON string is also a valid double-quoted YAML string."""
+    return json.dumps(text, ensure_ascii=False)
+
+
 def skill_table(names: list[str]) -> str:
     rows = ["| Skill | Publisher |", "|---|---|"]
     for n in names:
@@ -480,7 +486,7 @@ def stage_skill(cmd: str, num: int, title: str, stage_file: str, tmpl: str) -> t
 
     body = f"""---
 name: every-{cmd}
-description: {desc}
+description: {yaml_string(desc)}
 ---
 
 # EverySprint stage {num}: {title}
@@ -527,7 +533,7 @@ def support_skill(cmd: str) -> tuple[str, list[str]]:
     rules = COMMON_RULES.split("\n", 2)[2] if "## Rules" in s["body"] else COMMON_RULES
     body = f"""---
 name: every-{cmd}
-description: {s['description']}
+description: {yaml_string(s['description'])}
 ---
 
 # EverySprint: {s['title']}
@@ -539,9 +545,9 @@ description: {s['description']}
 
 
 def command_md(cmd: str, desc: str, hint: str) -> str:
-    hint_line = f"argument-hint: {hint}\n" if hint else ""
+    hint_line = f"argument-hint: {yaml_string(hint)}\n" if hint else ""
     return f"""---
-description: {desc}
+description: {yaml_string(desc)}
 {hint_line}---
 
 Load the `every-{cmd}` skill from the EverySprint plugin (listed as `every:every-{cmd}`) with the Skill tool and follow it exactly.

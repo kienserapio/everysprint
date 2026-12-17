@@ -1,5 +1,5 @@
 ---
-description: EverySprint: Show the next gate
+description: "EverySprint: Show the next gate"
 ---
 
 Load the `every-next` skill from the EverySprint plugin (listed as `every:every-next`) with the Skill tool and follow it exactly.
