@@ -25,3 +25,5 @@ jobs:
           python-version: "3.12"
       - name: Repository checks
         run: python3 scripts/check.py
+      - name: Tests for the checks
+        run: python3 scripts/test_check.py

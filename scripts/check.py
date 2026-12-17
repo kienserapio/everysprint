@@ -3,8 +3,8 @@
 
 Checks:
   1. JSON manifests parse and agree on the version.
-  2. Every SKILL.md and agent file has front matter with name and description, and
-     every front matter value (commands included) is safe for a strict YAML parser.
+  2. Every skill, command, and agent file has front matter that any YAML parser reads
+     the same way, with the fields it needs.
   3. Every relative Markdown link in source files resolves.
   4. Generated skills and commands are up to date (runs build.py --check).
   5. No banned content: local machine paths or likely secrets.
@@ -64,56 +64,66 @@ def check_manifests() -> None:
         err(f"manifest versions differ: {versions}")
 
 
-def front_matter(p: Path) -> dict[str, str]:
-    text = p.read_text()
-    if not text.startswith("---\n"):
-        return {}
-    end = text.find("\n---", 4)
-    fm = {}
-    for line in text[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip()
-    return fm
+NOT_STRINGS = {"null", "true", "false", "yes", "no", "on", "off", "y", "n"}
 
 
-def yaml_problem(value: str) -> str | None:
-    """Say why a strict YAML parser would reject or misread a one-line string value."""
-    if value.startswith('"'):
+def front_matter_value(raw: str) -> tuple[str, str | None]:
+    """Decode one value. Returns the text and, if the value is not allowed, the reason."""
+    if raw.startswith('"'):
         try:
-            json.loads(value)  # a JSON string is also a valid double-quoted YAML string
+            value = json.loads(raw)  # a JSON string is also a valid double-quoted YAML string
         except json.JSONDecodeError:
-            return "has broken double quotes"
-        return None
-    if value.startswith("'"):
-        return None if re.fullmatch(r"'(?:[^']|'')*'", value) else "has broken single quotes"
-    if ": " in value or value.endswith(":"):
-        return "contains an unquoted colon"
-    if " #" in value:
-        return "contains an unquoted comment sign"
-    if value[:1] in set("[]{}&*!|>%@`#,") or value[:2] in {"- ", "? "}:
-        return "starts with a YAML symbol and is not quoted"
-    return None
+            return "", "has broken double quotes"
+        return value, None if value.strip() else "is empty"
+    if not raw:
+        return "", "is empty"
+    if not raw[0].isalpha() or raw.lower() in NOT_STRINGS:
+        return raw, "is not plain text for a YAML parser; put it in double quotes"
+    if re.search(r":(\s|$)|\s#", raw):
+        return raw, "contains a colon or comment sign; put it in double quotes"
+    return raw, None
 
 
-def check_yaml_values() -> None:
-    files = [p for d, g in (("skills", "*/SKILL.md"), ("commands", "*.md"), ("agents", "*.md")) for p in (ROOT / d).glob(g)]
-    for p in sorted(files):
-        for key, value in front_matter(p).items():
-            problem = yaml_problem(value)
-            if problem:
-                err(f"{p.relative_to(ROOT)}: '{key}' {problem}")
+def parse_front_matter(text: str) -> tuple[dict[str, str], list[str]]:
+    """Read front matter as a small, strict subset of YAML, and list what breaks it.
+
+    Allowed: one `key: value` per line, each key once. A value is a double-quoted JSON
+    string, or plain text that every YAML parser reads as the same string.
+    """
+    m = re.match(r"---\n(.*?)\n---(?:\n|$)", text, flags=re.S)
+    if not m:
+        return {}, ["front matter is missing or not closed"]
+    fm: dict[str, str] = {}
+    problems = []
+    for line in m.group(1).split("\n"):
+        field = re.fullmatch(r"([A-Za-z][\w-]*):(?: +(.*?))? *", line)
+        if not field:
+            problems.append(f"front matter line is not 'key: value': {line!r}")
+            continue
+        key, raw = field.group(1), field.group(2) or ""
+        if key in fm:
+            problems.append(f"'{key}' appears twice")
+        fm[key], problem = front_matter_value(raw)
+        if problem:
+            problems.append(f"'{key}' {problem}")
+    return fm, problems
 
 
 def check_front_matter() -> None:
-    for p in list((ROOT / "skills").glob("*/SKILL.md")) + list((ROOT / "agents").glob("*.md")):
-        fm = front_matter(p)
+    files = [p for d, g in (("skills", "*/SKILL.md"), ("commands", "*.md"), ("agents", "*.md")) for p in (ROOT / d).glob(g)]
+    for p in sorted(files):
         rel = p.relative_to(ROOT)
-        if not fm.get("name") or not fm.get("description"):
-            err(f"{rel}: front matter needs name and description")
-        elif p.name == "SKILL.md" and fm["name"] != p.parent.name:
+        fm, problems = parse_front_matter(p.read_text())
+        for problem in problems:
+            err(f"{rel}: {problem}")
+        required = ["description"] if rel.parts[0] == "commands" else ["name", "description"]
+        missing = [key for key in required if key not in fm]
+        if missing:
+            err(f"{rel}: front matter needs {' and '.join(missing)}")
+            continue
+        if p.name == "SKILL.md" and fm["name"] != p.parent.name:
             err(f"{rel}: name '{fm['name']}' does not match folder")
-        elif len(fm["description"]) > 1024:
+        if len(fm["description"]) > 1024:
             err(f"{rel}: description longer than 1024 characters")
 
 
@@ -152,7 +162,6 @@ def check_generated() -> None:
 def main() -> int:
     check_manifests()
     check_front_matter()
-    check_yaml_values()
     check_links()
     check_banned()
     check_generated()
