@@ -27,6 +27,7 @@ class FrontMatter(unittest.TestCase):
         for raw in [
             "false", "null", "Yes", "off", "~", "123", "1.5", "2026-12-17", ".inf",
             "Stage 1: find it", "Stage 1:\tfind it", "Ends with:", "Uses # signs", "Uses\t# signs",
+            "false\t", "a\tb", "a\x00b", '"a\\u0000b"', '"a\\ud800b"',
             "[a, b]", "- item", "@name", "'single'", '"open', '"a" b', '""', "",
         ]:
             with self.subTest(raw=raw):

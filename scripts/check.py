@@ -74,9 +74,13 @@ def front_matter_value(raw: str) -> tuple[str, str | None]:
             value = json.loads(raw)  # a JSON string is also a valid double-quoted YAML string
         except json.JSONDecodeError:
             return "", "has broken double quotes"
+        if not value.isprintable():
+            return value, "contains a control or invalid character"
         return value, None if value.strip() else "is empty"
     if not raw:
         return "", "is empty"
+    if not raw.isprintable():
+        return raw, "contains a tab, control, or invalid character"
     if not raw[0].isalpha() or raw.lower() in NOT_STRINGS:
         return raw, "is not plain text for a YAML parser; put it in double quotes"
     if re.search(r":(\s|$)|\s#", raw):
