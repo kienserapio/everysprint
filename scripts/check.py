@@ -66,6 +66,7 @@ def check_manifests() -> None:
 
 UNSAFE_CHARS = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029\ud800-\udfff\ufeff\ufffe\uffff]")
 QUOTED = re.compile(r'"((?:[^"\\]|\\["\\])*)"')
+FIELDS = {"name", "description", "tools", "argument-hint"}
 NOT_STRINGS = {"null", "true", "false", "yes", "no", "on", "off", "y", "n"}
 
 
@@ -83,7 +84,7 @@ def front_matter_value(raw: str) -> tuple[str, str | None]:
         return "", "is empty"
     if not raw[0].isalpha() or raw.lower() in NOT_STRINGS:
         return raw, "is not plain text for a YAML parser; put it in double quotes"
-    if re.search(r":(\s|$)|\s#", raw):
+    if re.search(r":( |$)| #", raw):
         return raw, "contains a colon or comment sign; put it in double quotes"
     return raw, None
 
@@ -91,7 +92,7 @@ def front_matter_value(raw: str) -> tuple[str, str | None]:
 def parse_front_matter(text: str) -> tuple[dict[str, str], list[str]]:
     """Read front matter as a small, strict subset of YAML, and list what breaks it.
 
-    Allowed: one `key: value` per line, each key once. A value is plain text that every
+    Allowed: one `key: value` per line, each key once and listed in FIELDS. A value is plain text that every
     YAML parser reads as the same string, or double-quoted text with only \\" and \\\\ escapes.
     """
     m = re.match(r"---\n(.*?)\n---(?:\n|$)", text, flags=re.S)
@@ -105,6 +106,8 @@ def parse_front_matter(text: str) -> tuple[dict[str, str], list[str]]:
             problems.append(f"front matter line is not 'key: value': {line!r}")
             continue
         key, raw = field.group(1), field.group(2) or ""
+        if key not in FIELDS:
+            problems.append(f"'{key[:40]}' is not a supported field; add it to FIELDS in check.py if it should be")
         if key in fm:
             problems.append(f"'{key}' appears twice")
         fm[key], problem = front_matter_value(raw)

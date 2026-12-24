@@ -15,7 +15,6 @@ Standard library only. No network access.
 from __future__ import annotations
 
 import filecmp
-import json
 import re
 import shutil
 import sys
@@ -434,8 +433,10 @@ COMMON_RULES = """## Rules
 
 
 def yaml_string(text: str) -> str:
-    """Quote a front matter value. A JSON string is also a valid double-quoted YAML string."""
-    return json.dumps(text, ensure_ascii=False)
+    """Quote a front matter value with the two escapes check.py accepts."""
+    if re.search(r"[\x00-\x1f\x7f-\x9f]", text):
+        raise ValueError(f"front matter text has a line break, tab, or control character: {text!r}")
+    return '"' + text.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
 def skill_table(names: list[str]) -> str:
