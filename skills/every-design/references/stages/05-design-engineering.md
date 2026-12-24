@@ -5,10 +5,10 @@ Design Engineering decides how the product looks, reads, and moves before interf
 ## Purpose
 
 - Give builders a design system and screen specifications, so interface decisions are not made ad hoc in code.
-- Make the design the user's own: the system comes from the project or the user, never from the agent's defaults.
+- Give the user a design system grounded in their project, with a starting point when they leave the visual direction open.
 - Settle accessibility at the source: colors, type sizes, and targets pass before anything is built on them.
 
-This stage never prescribes a specific look. The kit supplies method and quality rules; the project supplies the style.
+The project's style and the user's visual direction take precedence. A project with no design direction starts from the kit's house design system.
 
 ## When to run
 
@@ -78,15 +78,11 @@ These skills offer options and checks. They do not choose the project's style; t
 
 ### Step 2: Find the design system source
 
-Use the first source that exists, in this order:
+Follow the [design system source order](../tracks/design-engineering/05-design-system.md#source-order). Check the repository, the decision log, and the current prompt for design material or a stated visual direction.
 
-| Order | Source | What to do |
-|---|---|---|
-| 1 | The project's own system | Tokens, theme, or a design document already in the repository or supplied as brand material. Document it, fill gaps, and keep its values. |
-| 2 | The user's personal system | Ask whether the user has a design system they use across projects. If yes, ask for it and apply it. |
-| 3 | Neither exists | Interview the user and create one from their answers and references. |
+If all three leave the visual direction open, use the [house design system](../tracks/design-engineering/house-design-system.md) as the starting point. A prompt that only describes what to build is enough to select this fallback. If the user gives a different direction during the interview, follow it and resolve open choices with them.
 
-Record which source was used in `docs/DECISIONS.md`. Never fall back to the agent's own stylistic habits; when the user has no preference on a point, offer two or three options and let them choose.
+Record the source in `docs/DECISIONS.md`. The design interview and approval gate still apply.
 
 ### Step 3: Interview
 
@@ -189,7 +185,7 @@ After sign-off, the design system describes intent. It is never changed without 
 
 Questions marked (core) are asked in lite mode too.
 
-1. Is there an existing design system or brand for this project, do you have a personal system you want used, or should one be created? (core)
+1. Confirm the design source if it is unresolved. If the project has no visual direction, show the house system as the starting point and let the user choose a different direction. (core)
 2. Is there a design file, logo, or brand guide?
 3. Name three sites or apps that feel right, and what to take from each. (core)
 4. Name one that feels wrong, and why.
