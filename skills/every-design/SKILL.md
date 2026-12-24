@@ -1,6 +1,6 @@
 ---
 name: every-design
-description: EverySprint stage 5 of 9, Design Engineering: design the experience and the design system before code. Use when the user asks for a design system, UX spec, screens, a visual direction, or design work before building an interface.
+description: "EverySprint stage 5 of 9, Design Engineering: design the experience and the design system before code. Use when the user asks for a design system, UX spec, screens, a visual direction, or design work before building an interface."
 ---
 
 # EverySprint stage 5: Design Engineering

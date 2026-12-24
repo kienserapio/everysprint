@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 6: Agentic Development
-argument-hint: [notes]
+description: "EverySprint stage 6: Agentic Development"
+argument-hint: "[notes]"
 ---
 
 Load the `every-build` skill from the EverySprint plugin (listed as `every:every-build`) with the Skill tool and follow it exactly.

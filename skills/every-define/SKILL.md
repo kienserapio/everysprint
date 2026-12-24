@@ -1,6 +1,6 @@
 ---
 name: every-define
-description: EverySprint stage 2 of 9, Requirements Definition: turn the idea into an agreed scope through a live interview. Use when the user wants a PRD, requirements, user stories, scope, or to decide what to build.
+description: "EverySprint stage 2 of 9, Requirements Definition: turn the idea into an agreed scope through a live interview. Use when the user wants a PRD, requirements, user stories, scope, or to decide what to build."
 ---
 
 # EverySprint stage 2: Requirements Definition

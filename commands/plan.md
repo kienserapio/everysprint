@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 4: Implementation Planning
-argument-hint: [notes]
+description: "EverySprint stage 4: Implementation Planning"
+argument-hint: "[notes]"
 ---
 
 Load the `every-plan` skill from the EverySprint plugin (listed as `every:every-plan`) with the Skill tool and follow it exactly.

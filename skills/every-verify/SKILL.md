@@ -1,6 +1,6 @@
 ---
 name: every-verify
-description: EverySprint stage 7 of 9, Independent Verification and Validation: have an independent reviewer try to break the sprint. Use when a sprint or task is built and needs review, QA, verification, or acceptance testing.
+description: "EverySprint stage 7 of 9, Independent Verification and Validation: have an independent reviewer try to break the sprint. Use when a sprint or task is built and needs review, QA, verification, or acceptance testing."
 ---
 
 # EverySprint stage 7: Independent Verification and Validation

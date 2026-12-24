@@ -1,6 +1,6 @@
 ---
 name: every-grow
-description: EverySprint stage 9 of 9, Growth Engineering: help the product get found, measured, and improved. Use when the user asks about SEO, AI-answer visibility (AEO), app store optimization, analytics, conversion, or launch.
+description: "EverySprint stage 9 of 9, Growth Engineering: help the product get found, measured, and improved. Use when the user asks about SEO, AI-answer visibility (AEO), app store optimization, analytics, conversion, or launch."
 ---
 
 # EverySprint stage 9: Growth Engineering

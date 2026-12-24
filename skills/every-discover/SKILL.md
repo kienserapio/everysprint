@@ -1,6 +1,6 @@
 ---
 name: every-discover
-description: EverySprint stage 1 of 9, Discovery: find out whether the idea is worth building and what already exists. Use when the user has a new idea, a new product, or asks for research, a competitor scan, or a feasibility check before building.
+description: "EverySprint stage 1 of 9, Discovery: find out whether the idea is worth building and what already exists. Use when the user has a new idea, a new product, or asks for research, a competitor scan, or a feasibility check before building."
 ---
 
 # EverySprint stage 1: Discovery

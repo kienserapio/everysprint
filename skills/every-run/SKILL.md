@@ -1,6 +1,6 @@
 ---
 name: every-run
-description: Runs the EverySprint workflow end to end: all nine stages in order, pausing at every interview and gate. Use when the user says run everysprint, start the workflow, take this from idea to launch, or wants the whole lifecycle rather than a single stage.
+description: "Runs the EverySprint workflow end to end: all nine stages in order, pausing at every interview and gate. Use when the user says run everysprint, start the workflow, take this from idea to launch, or wants the whole lifecycle rather than a single stage."
 ---
 
 # EverySprint: Run the full workflow

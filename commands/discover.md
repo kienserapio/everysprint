@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 1: Discovery
-argument-hint: [notes]
+description: "EverySprint stage 1: Discovery"
+argument-hint: "[notes]"
 ---
 
 Load the `every-discover` skill from the EverySprint plugin (listed as `every:every-discover`) with the Skill tool and follow it exactly.

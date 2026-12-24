@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 8: Deployment Engineering and Operations
-argument-hint: [notes]
+description: "EverySprint stage 8: Deployment Engineering and Operations"
+argument-hint: "[notes]"
 ---
 
 Load the `every-ship` skill from the EverySprint plugin (listed as `every:every-ship`) with the Skill tool and follow it exactly.
