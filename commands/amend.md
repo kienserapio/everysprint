@@ -1,6 +1,6 @@
 ---
-description: EverySprint: Amend before a change
-argument-hint: <the change>
+description: "EverySprint: Amend before a change"
+argument-hint: "<the change>"
 ---
 
 Load the `every-amend` skill from the EverySprint plugin (listed as `every:every-amend`) with the Skill tool and follow it exactly.

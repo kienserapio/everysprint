@@ -1,6 +1,6 @@
 ---
 name: every-ship
-description: EverySprint stage 8 of 9, Deployment Engineering and Operations: deploy the product and make it operable. Use when the user wants to deploy, release, go live, set up CI, monitoring, backups, or a rollback plan.
+description: "EverySprint stage 8 of 9, Deployment Engineering and Operations: deploy the product and make it operable. Use when the user wants to deploy, release, go live, set up CI, monitoring, backups, or a rollback plan."
 ---
 
 # EverySprint stage 8: Deployment Engineering and Operations

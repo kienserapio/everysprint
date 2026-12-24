@@ -1,6 +1,6 @@
 ---
-description: EverySprint: Set up a project
-argument-hint: [project name]
+description: "EverySprint: Set up a project"
+argument-hint: "[project name]"
 ---
 
 Load the `every-setup` skill from the EverySprint plugin (listed as `every:every-setup`) with the Skill tool and follow it exactly.

@@ -1,6 +1,6 @@
 ---
 name: every-next
-description: Tells the user exactly what the current EverySprint gate still needs and the next command to run. Use when the user asks what's next, what is blocking, or how to move to the next stage.
+description: "Tells the user exactly what the current EverySprint gate still needs and the next command to run. Use when the user asks what's next, what is blocking, or how to move to the next stage."
 ---
 
 # EverySprint: Show the next gate

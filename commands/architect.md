@@ -1,6 +1,6 @@
 ---
-description: EverySprint stage 3: Architecture and Systems Engineering
-argument-hint: [notes]
+description: "EverySprint stage 3: Architecture and Systems Engineering"
+argument-hint: "[notes]"
 ---
 
 Load the `every-architect` skill from the EverySprint plugin (listed as `every:every-architect`) with the Skill tool and follow it exactly.

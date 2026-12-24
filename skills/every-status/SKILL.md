@@ -1,6 +1,6 @@
 ---
 name: every-status
-description: Shows where an EverySprint project is: current stage and sprint, gate results, open decisions, and document sync state. Use when the user asks for status, progress, where are we, or what is done.
+description: "Shows where an EverySprint project is: current stage and sprint, gate results, open decisions, and document sync state. Use when the user asks for status, progress, where are we, or what is done."
 ---
 
 # EverySprint: Show project status

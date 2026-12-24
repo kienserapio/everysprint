@@ -3,7 +3,8 @@
 
 Checks:
   1. JSON manifests parse and agree on the version.
-  2. Every SKILL.md and agent file has valid front matter with name and description.
+  2. Every SKILL.md and agent file has front matter with name and description, and
+     every front matter value (commands included) is safe for a strict YAML parser.
   3. Every relative Markdown link in source files resolves.
   4. Generated skills and commands are up to date (runs build.py --check).
   5. No banned content: local machine paths or likely secrets.
@@ -76,6 +77,34 @@ def front_matter(p: Path) -> dict[str, str]:
     return fm
 
 
+def yaml_problem(value: str) -> str | None:
+    """Say why a strict YAML parser would reject or misread a one-line string value."""
+    if value.startswith('"'):
+        try:
+            json.loads(value)  # a JSON string is also a valid double-quoted YAML string
+        except json.JSONDecodeError:
+            return "has broken double quotes"
+        return None
+    if value.startswith("'"):
+        return None if re.fullmatch(r"'(?:[^']|'')*'", value) else "has broken single quotes"
+    if ": " in value or value.endswith(":"):
+        return "contains an unquoted colon"
+    if " #" in value:
+        return "contains an unquoted comment sign"
+    if value[:1] in set("[]{}&*!|>%@`#,") or value[:2] in {"- ", "? "}:
+        return "starts with a YAML symbol and is not quoted"
+    return None
+
+
+def check_yaml_values() -> None:
+    files = [p for d, g in (("skills", "*/SKILL.md"), ("commands", "*.md"), ("agents", "*.md")) for p in (ROOT / d).glob(g)]
+    for p in sorted(files):
+        for key, value in front_matter(p).items():
+            problem = yaml_problem(value)
+            if problem:
+                err(f"{p.relative_to(ROOT)}: '{key}' {problem}")
+
+
 def check_front_matter() -> None:
     for p in list((ROOT / "skills").glob("*/SKILL.md")) + list((ROOT / "agents").glob("*.md")):
         fm = front_matter(p)
@@ -123,6 +152,7 @@ def check_generated() -> None:
 def main() -> int:
     check_manifests()
     check_front_matter()
+    check_yaml_values()
     check_links()
     check_banned()
     check_generated()

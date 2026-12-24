@@ -1,6 +1,6 @@
 ---
 name: every-plan
-description: EverySprint stage 4 of 9, Implementation Planning: break the work into sprints that each show visible progress. Use when the user asks for an implementation plan, a roadmap, sprints, tickets, or a test plan.
+description: "EverySprint stage 4 of 9, Implementation Planning: break the work into sprints that each show visible progress. Use when the user asks for an implementation plan, a roadmap, sprints, tickets, or a test plan."
 ---
 
 # EverySprint stage 4: Implementation Planning

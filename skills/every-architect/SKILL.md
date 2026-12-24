@@ -1,6 +1,6 @@
 ---
 name: every-architect
-description: EverySprint stage 3 of 9, Architecture and Systems Engineering: decide how the system is built before anything is built. Use when the user asks for architecture, system design, a technical design document, a data model, an API spec, a stack choice, or an infrastructure plan.
+description: "EverySprint stage 3 of 9, Architecture and Systems Engineering: decide how the system is built before anything is built. Use when the user asks for architecture, system design, a technical design document, a data model, an API spec, a stack choice, or an infrastructure plan."
 ---
 
 # EverySprint stage 3: Architecture and Systems Engineering
