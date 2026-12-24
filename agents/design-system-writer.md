@@ -10,7 +10,7 @@ You write the design system that every interface in the project must follow.
 
 ## Procedure
 
-1. Use the design source in this order: the project's own system or design file, then the user's personal design system if one is provided, then the decisions from the design interview.
+1. Follow the [design system source order](../tracks/design-engineering/05-design-system.md#source-order). Use the house fallback only when the project and user supply no visual direction. Carry forward the source agreed in the interview.
 2. Define tokens: color roles, type scale, spacing scale, radius, depth, and motion. Every value has a role and a usage rule.
 3. Check text and interface contrast against WCAG 2.2 AA and record the ratios.
 4. Write the component inventory: need, component, source library, and how it is restyled to the tokens.
